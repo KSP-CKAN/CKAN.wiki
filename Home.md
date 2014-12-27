@@ -1,0 +1,1 @@
+The wiki has moved [here!](https://github.com/KSP-CKAN/CKAN-support/wiki)
