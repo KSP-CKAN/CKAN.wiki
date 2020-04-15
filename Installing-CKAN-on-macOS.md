@@ -14,7 +14,22 @@ If you are on macOS Catalina, you'll notice that CKAN's Console UI opens in a te
 This is because macOS dropped support for 32-bit applications with version 10.15, and Mono's WinForms implementation is 32-bit only.
 For more information, check [this PR](https://github.com/KSP-CKAN/CKAN/pull/2911) and [this issue](https://github.com/KSP-CKAN/CKAN/issues/2272).
 
-## ~~Installing via Homebrew~~
+## Installing via Homebrew
+
+**UPDATE of April 2020:**
+
+This worked for me on macOS Mojave:
+```
+$ brew update
+$ brew install mono
+$ brew install ckan
+$ ckan consoleui
+```
+Installed versions are:
+```
+ckan 1.27.0
+mono 6.8.0.105
+```
 
 **NOTE**: As of early 2019, Mono does not work when installed via Homebrew, see [Homebrew/homebrew-core#35848](https://github.com/Homebrew/homebrew-core/issues/35848). Use the above method to install Mono.
 
