@@ -54,7 +54,7 @@ Adding a mod to CKAN is a matter of writing a small [JSON](http://en.wikipedia.o
 
    For GitHub:
    ```json
-       "$kref": "#/ckan/gitub/YourUserName/YourRepositoryName",
+       "$kref": "#/ckan/github/YourUserName/YourRepositoryName",
    ```
 5. Tell CKAN about your mod's compatibility. If you have a KSP-AVC .version file:
    ```json
