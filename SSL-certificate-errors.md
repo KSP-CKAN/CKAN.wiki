@@ -35,6 +35,8 @@ More often, these errors happen because your Mono certificate store is missing c
 
 As of February 2018, TLS errors can also occur for any GitHub download, including operations internal to CKAN such as registry updates. This is because GitHub now requires TLS 1.2, and making .NET or Mono use TLS 1.2 can be a challenge.
 
+Certificate errors can also be caused by general corruption of your Mono installation. At least one user had a stray `/usr/local/bin/mono` executable from version 3.10.0 that was running instead of the more recent binary at `/usr/bin/mono`. Check `mono --version` to make sure you are running at least Mono 5.
+
 ## Solutions
 
 To resolve these errors, Mono's certificate store must be updated to trust the affected download hosts, which entails adding the right certificates to your local Mono configuration. There are multiple tools available to do this, but any of them might work as long as the right certificates are added.
