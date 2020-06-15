@@ -9,7 +9,8 @@ As with anything CKAN, this document is always open to corrections and improveme
 Due to CKAN being actively developed this document may be incomplet or inkorrekt, some details may change or may have already changed. Hopefully the program structure remains relatively the same (or it'd be reasonable to update this).
 
 All code examples are in pseudo- C#. All typenames look like `SomeClassType`. This is some code:
-```
+
+```csharp
 void foo() { return 1; }
 
 foo(1);
@@ -49,11 +50,12 @@ You can find all relevant code for this section in [master/CKAN/Core](https://gi
 * Strongly- typed representation of CKAN metadata.
 * Modules are uniquely identified by their `string identifier` field, two different mods cannot have the same identifier (this is enforced at repository level)
 * Contains accessors for all schema fields, for example:
-```
-CkanModule mod = ...;
-Console.WriteLine(mod.download); 
-```
-will print the download URL for a mod. Note that optional fields in the schema can result in `null` values, so remember to check!
+
+  ```csharp
+  CkanModule mod = ...;
+  Console.WriteLine(mod.download); 
+  ```
+  will print the download URL for a mod. Note that optional fields in the schema can result in `null` values, so remember to check!
 
 #### CkanModule ([Module.cs](https://github.com/KSP-CKAN/CKAN/blob/master/Core/Types/Module.cs))
 * A concrete instance of a CKAN module.
