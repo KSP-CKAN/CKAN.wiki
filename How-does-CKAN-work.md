@@ -22,7 +22,7 @@ If the bot encounters any errors or warnings while checking a mod, it sends them
 
 ### Archiving
 
-If a mod's license allows it to be redistributed, then the bot will also upload an unmodified copy of it to [the Internet Archive](https://archive.org/details/kspckanmods) as a fallback in case the main host becomes unavailable.
+If a mod's license allows it to be redistributed, then the bot will also upload an unmodified copy of it to [the Internet Archive](https://archive.org/details/kspckanmods?sort=-publicdate) as a fallback in case the main host becomes unavailable.
 
 ## Pull requests
 
