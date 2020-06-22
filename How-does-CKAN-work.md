@@ -8,11 +8,21 @@ The registry is generated from the [CKAN-meta repository](https://github.com/KSP
 
 The cache is downloaded from the same links that are used when installing mods manually. CKAN does not maintain its own hosting servers.
 
- ## NetKAN bot
+## NetKAN bot
 
 The CKAN team maintains a group of microservices, known as the **bot**, that crawls known mods looking for new versions. The bot scans the [NetKAN repository](https://github.com/KSP-CKAN/NetKAN) to find the mods to check, and it downloads the latest versions to inspect them for changes. Any new data it finds is added to the CKAN-meta repository. The bot's code is in the [NetKAN-Infra repository](https://github.com/KSP-CKAN/NetKAN-Infra), look there for details on how it works.
 
-The bot runs about once every 2-6 hours. Every 5 minutes it updates its status page at http://status.ksp-ckan.space/ with any errors it encountered. This can be used to identify problems with indexing new mod versions. This page's code is in the [NetKAN-status](https://github.com/KSP-CKAN/NetKAN-status) repository.
+### Webhooks and polling interval
+
+Mods hosted on [SpaceDock](https://spacedock.info/) are indexed immediately by a webhook trigger when they're updated; other mods are checked every 30 minutes. SpaceDock mods with version files are included in those passes in case their online version files are changed, and all SpaceDock mods are also checked once per day in case anything goes wrong with the webhooks.
+
+### Notifications and status page
+
+If the bot encounters any errors or warnings while checking a mod, it sends them to [CKAN Discord](https://discord.gg/Mb4nXQD) and its status page at http://status.ksp-ckan.space/ (refreshed every 5 minutes). This can be used to identify problems with indexing new mod versions. This page's code is in the [NetKAN-status](https://github.com/KSP-CKAN/NetKAN-status) repository.
+
+### Archiving
+
+If a mod's license allows it to be redistributed, then the bot will also upload an unmodified copy of it to [the Internet Archive](https://archive.org/details/kspckanmods) as a fallback in case the main host becomes unavailable.
 
 ## Pull requests
 
