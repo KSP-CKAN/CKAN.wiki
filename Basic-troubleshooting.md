@@ -1,4 +1,4 @@
-This page will supply you with basic troubleshooting advice to get CKAN running on the off chance that it doesn't work out of the box as well as attempt to answer some frequent questions seen on irc. Note that this page is an eternal work in progress and might lack answers to certain problems or have notes of additions to be made.
+This page will supply you with basic troubleshooting advice to get CKAN running on the off chance that it doesn't work out of the box as well as attempt to answer some frequent questions. Note that this page is an eternal work in progress and might lack answers to certain problems or have notes of additions to be made.
 A process to work around most errors caused by changing metadata is to [[clean and reinstall your KSP installation|Clean and reinstall process]].
 
 ## CKAN won't start
