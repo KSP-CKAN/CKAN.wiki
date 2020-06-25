@@ -26,7 +26,6 @@
 - [[Metadata labeling guide]]
 - [[Logging and user interaction]]
 - [[Releasing a new CKAN client]]
-- [[Qboid]], our IRC bot
 - [[Configuring Jenkins]]
 
 ### Guides
