@@ -163,4 +163,4 @@ tl;dr: Use INFO.
 
 You can [click here](https://github.com/KSP-CKAN/CKAN/issues?q=is%3Aopen+is%3Aissue+label%3Abug) to see a list of all issues we're currently tracking that we have confirmed as bugs. To see all issues (confirmed and unconfirmed bugs alike) [click here](https://github.com/KSP-CKAN/CKAN/issues).
 
-If you have any trouble, remember that we are happy to help you on the [IRC channel](http://webchat.esper.net/?channels=ckan)!
+If you have any trouble, remember that we are happy to help you on the [Discord Server](https://discord.gg/Mb4nXQD)!
