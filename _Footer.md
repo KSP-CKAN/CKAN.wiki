@@ -1,1 +1,1 @@
-Contact us on the [Forums](https://forum.kerbalspaceprogram.com/index.php?/topic/154922-ckan﻿/), on [IRC](http://webchat.esper.net/?channels=ckan) or on our [Discord Server](https://discord.gg/Mb4nXQD)
+Contact us on the [Forums](https://forum.kerbalspaceprogram.com/index.php?/topic/154922-ckan﻿/) or on our [Discord Server](https://discord.gg/Mb4nXQD)
