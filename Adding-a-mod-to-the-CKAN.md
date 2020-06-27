@@ -110,7 +110,7 @@ Adding a mod to CKAN is a matter of writing a small [JSON](http://en.wikipedia.o
    ```
    In all of the above cases, the `name` field should be set to the identifier of the mod in question. You can find identifiers of active modules by searching the [status page](http://status.ksp-ckan.space/).
 7. Verify your metadata file.
-   1. Download [`netkan.exe`](https://ckan-travis.s3.amazonaws.com/netkan.exe)
+   1. Download [`netkan.exe`](https://ksp-ckan.s3-us-west-2.amazonaws.com/netkan.exe)
    2. Run it to process your module:
       ```bash
       netkan.exe --verbose <identifier>.netkan
