@@ -36,7 +36,7 @@ You do not need to build the binary. [Travis](https://travis-ci.org/KSP-CKAN/CKA
 
 ## After the release
 
-1. Update the IRC channel topic with the version of the new release.
+1. Post the change log to the Discord `#announcements` channel.
 1. Update the forum thread topic with the version and date of the new release.
 1. Post in the forum with release notes and a link to the releases page.
 1. Start a new "unreleased" stub in the changelog file and push the release number to the next odd integer.
