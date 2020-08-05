@@ -63,7 +63,7 @@ When you click on the Changeset tab it will show the list of mods you have choos
 
 ![USI FTT changeset tab](https://i.imgur.com/xwWn6m3.png)
 
-By clicking "Apply", you will initiate the installation of the listed mods and a new tab will open up showing download progression, download speed and installation messages. After installation is complete everything will work out of the box!
+By clicking "Apply", you will start the installation of the listed mods and a new tab will open up showing download progress, download speed and any installation messages. After installation is complete everything will work out of the box!
 
 Should anything go wrong during the installation, CKAN will revert the GameData directory to its previous state, so don't worry about ruining your installation!
 
