@@ -196,6 +196,18 @@ This is mostly useful for mods hosted on GitHub and SpaceDock, as mods hosted el
 
 Note that the status page reflects only the bot's processing, and does not change when a mod's metadata is modified manually via pull requests on GitHub. However, such updates will be shown after the bot's next pass is completed.
 
+## How to package mods for CKAN
+
+CKAN does not have special requirements for download file formats; normal ZIP files are expected. The intention is that it should work with commonly used formats that mod authors use. If you are not sure whether your mod will work in CKAN, try unzipping it with the standard tools that users would use for manual installation on commonly used operating systems. If you see errors like these, then your ZIPs probably won't work in CKAN either:
+
+![image](https://user-images.githubusercontent.com/1559108/94192747-e5170380-fe9e-11ea-8af4-47f61d2dbacb.png)
+
+![image](https://user-images.githubusercontent.com/1559108/94192777-ed6f3e80-fe9e-11ea-8a7b-2cf4913adfa9.png)
+
+If your mod can be extracted by users for manual installation but isn't working with CKAN, please submit an issue so we can investigate:
+
+- https://github.com/KSP-CKAN/CKAN/issues/new/choose
+
 ## Help! I need to overwrite another mod's files
 
 Some mods need to change data from another mod. For example, Scatterer contains a file in `GameData\scatterer\config\planetsList.cfg` that specifies the visual effects to use for each celestial body. Planet packs often wish to configure these effects for their own custom planets.
