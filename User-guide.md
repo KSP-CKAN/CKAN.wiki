@@ -1,5 +1,3 @@
-# User guide
-
 In this page you will learn how to install CKAN and use it to install your first mod. Please note that CKAN is still under active development and that the information on this page might be out of date.
 
 The CKAN client is heavily inspired by the many package management utilities available on Unix platforms: you might be already familiar with one of them.
@@ -24,9 +22,9 @@ NOTES:
 ## Using the client
 
 There are three ways to use the client:
-- using the GUI;
-- using the command line;
-- using the [consoleui](https://github.com/KSP-CKAN/CKAN/pull/2177);
+- [Using the GUI](#Using-the-GUI) (default on Windows and Linux)
+- [Using the console UI](#Using-the-console-UI) (default on macOS)
+- [Using the command line](#Using-the-command-line)
 
 While the GUI is certainly the easiest option, advanced users might feel more comfortable using the command line.
 
@@ -34,10 +32,10 @@ While the GUI is certainly the easiest option, advanced users might feel more co
 
 ![CKAN v1.28.0 main screen](https://user-images.githubusercontent.com/28812678/89108923-0a5a3900-d43d-11ea-817f-b9d8459cff4d.png)
 
-To open the GUI, just run the executable you have downloaded with no arguments to bring up the window. From here you can:
-- see all the available packages;
-- click on a package to see its description: author, version, license, relationship with other packages, and more;
-- manage and launch any KSP installation.
+To open the GUI on Windows or Linux, run the executable you have downloaded with no arguments. From here you can:
+- See all the available packages
+- Click on a package to see its description: author, version, license, relationship with other packages, and more
+- Manage and launch any KSP installation
 
 When you first launch CKAN, it will ask if you want to use auto-updates which is recommended to always have the latest client version. After that a dialog window will appear after CKAN has scanned your system to find your KSP installation directory: if for any reason it's unable to find it on its own, or if you want to manage another installation, you can just add another using the "Add new" button. Browse to your KSP installation and select the `buildID.txt` or `buildID64.txt` file, then click `Open` (see [Adding game folders](#Adding-game-folders)).
 
@@ -96,7 +94,29 @@ By default, CKAN requires mods to be compatible with your exact game version. Ho
 
 However, remember that KSP often breaks mod compatibility, even between minor versions! If you install mods that are not explicitly compatible with your game version, your game may become unstable or raise error messages. Use this feature at your own risk!
 
-### Using the CLI
+### Using the console UI
+
+You can start the console UI by opening a terminal and running:
+
+```
+ckan consoleui
+```
+
+On macOS 10.15 (Catalina) and later, console UI is the **default** when you double click the CKAN icon because Apple decided to sunset support for 32-bit applications, leaving no way to run WinForms apps like CKAN's GUI in Mono.
+
+In general the console UI obeys conventions of DOS applications from the early 1990s. The bottom line of the window describes keystrokes that are currently available, in addition to:
+
+- Tab - Move the focus from one field to the next
+- Arrows - Move the focus up, down, left, or right within the currently focused field
+- Alt+X - Quit
+
+In most screens, additional options are available via the hamburger menu, accessed via **F10**.
+
+For more details, see the documentation from when the console UI was created:
+
+- https://github.com/KSP-CKAN/CKAN/pull/2177
+
+### Using the command line
 
 Advanced users might like the command line more. If you have already used package managers like pacman or apt-get, you will find ckan familiar.
 
