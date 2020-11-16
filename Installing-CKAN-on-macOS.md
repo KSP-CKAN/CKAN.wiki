@@ -75,3 +75,7 @@ when you install Mono, you most likely are installing it to the base /applicatio
 ![](https://cloud.githubusercontent.com/assets/20469046/16895885/7b30c1b4-4b50-11e6-859b-937c79923e24.png)
 
 -->
+
+## Using Console UI
+
+If you are on macOS 10.15 or later, see [[the user guide|User-guide#using-the-console-ui]] for help with using the Terminal-based UI.
