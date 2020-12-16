@@ -1,6 +1,6 @@
 # Getting Started
 
-If you want to help us by contributing code, great! The CKAN is coded using C#, targeting the latest Mono. Beware that building with Mono 6.8 is broken as of version 6.8.0.96, see [this PR for details](https://github.com/KSP-CKAN/CKAN/pull/2964).
+If you want to help us by contributing code, great! The CKAN is coded using C#, targeting the latest Mono.
 Free tools exist for all the major platforms:
 
 ## Ubuntu / Linux
