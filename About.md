@@ -10,3 +10,10 @@ CKAN is the first mod manager designed to fit the needs of modders as well as th
 
 CKAN isn't reliant on any one person to index mods:
 - metadata for mods can be contributed by anyone simply by following the steps in [[Adding-a-mod-to-the-CKAN]]
+
+Presentations by CKAN team members:
+
+- [To the moon: FOSS lessons from building the Comprehensive Kerbal Archive Network](https://www.youtube.com/watch?v=dkMFoo60d0s)
+- [Come on; do you want your mods to live forever?](https://www.youtube.com/watch?v=Y2e8wjcQo8g)
+- [Open collaborations: leadership succession and leadership success](https://www.youtube.com/watch?v=yjJ5aAoL1Mg)
+- [Kerbal Space Program: A Journey into Mod Metadata Herding](https://www.youtube.com/watch?v=lvcz-BsUIWg)
