@@ -34,11 +34,11 @@ You can start a new branch off an existing branch that hasn't been merged, if th
 
 It is suggested that branches start with the issue number they address, such as `8_fix_spelling`. If a substantive amount of work is to occur, then consider opening an issue for it first. This lets other developers know what's coming, and also prevents them from possibly embarking on something that duplicates or conflicts with your work.
 
-## Close issues with commits
+## Close issues with pull requests
 
-Github has the ability to [close issues with commits](https://help.github.com/articles/closing-issues-via-commit-messages/), by including a message such as `closes #23` in a commit message. This won't close the commit until it is merged to master.
+GitHub has the ability to [close issues with pull requests](https://docs.github.com/en/github/managing-your-work-on-github/linking-a-pull-request-to-an-issue#linking-a-pull-request-to-an-issue-using-a-keyword), by including a message such as `Closes #23` in a pull request message. This won't close the issue until it is merged to master.
 
-This means that issues don't remain open when they've been fixed, and conversely ensures that issues don't get closed before they've been 
+This means that issues don't remain open when they've been fixed, and conversely ensures that issues don't get closed before they've been fixed.
 
 ## Write tests
 
