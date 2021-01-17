@@ -137,10 +137,6 @@ First thing you will have to do is [clone](https://help.github.com/articles/clon
 
 ## Communication with other contributors
 
-All contributors and fans hang out in #ckan @ irc.esper.net
+All contributors hang out in our [Discord Server](https://discord.gg/Mb4nXQD)
 
 Come and talk to us :)
-
-If you don't have an IRC client installed - [here is one that runs in your browser](https://kiwiirc.com/client).
-
-We recently also started our [Discord Server](https://discord.gg/Mb4nXQD)
