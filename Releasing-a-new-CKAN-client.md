@@ -1,5 +1,21 @@
 ## When merging pull requests
 
+### Easy
+
+1. ```bash
+   git checkout master
+   bin/ckan-merge-pr.py pr_num
+   ```
+2. The script will pull and merge the PR's changes, add a line to the top of the change log, and open the change log in your editor
+3. Move the change log entry to the right section and replace the "UNKNOWN" tag with the appropriate tag for the change, then save and close your editor
+4. The script will commit the changes with an appropriate commit message
+5. Inspect the merge in your working copy; if everything looks OK:
+   ```bash
+   git push
+   ```
+
+### Advanced
+
 Merging pull requests is a great time to update `CHANGELOG.md`. You can do this as a separate commit on master, but with a bit of git-fu you can update it as part of the merge commit itself!
 
 ```
