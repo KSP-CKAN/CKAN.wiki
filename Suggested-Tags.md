@@ -4,14 +4,15 @@
 
 These tags group mods broadly by how they do what they do. Each mod should ideally have at least one of these:
 
-* **parts** - Mods that provide new pieces that you can add to your planes or rockets
+* **parts**   - Mods that provide new pieces that you can add to your planes or rockets
 * **physics** - Mods that change something about the physics, such as atmospheric lift/drag, re-entry heating, or craft rigidity
-* **plugin** - Mods that contain a DLL
-* **app** - Mods that include or work best with something executable or web-based that runs outside of KSP
-* **config** - Mods that add alternative or default configuration, such as tech trees or ModuleManager patches
+* **plugin**  - Mods that contain a DLL
+* **app**     - Mods that include or work best with something executable or web-based that runs outside of KSP
+* **config**  - Mods that add alternative or default configuration, such as tech trees or ModuleManager patches
 * **library** - Mods that do nothing by themselves, but provide functionality for other mods
-* **flags** - Mods that provide new flags
-* **agency** - Mods that add agencies that can submit contracts
+* **flags**   - Mods that provide new flags
+* **agency**  - Mods that add agencies that can submit contracts
+* **suits**   - Mods that add custom suits
 
 ## Mod descriptors
 
