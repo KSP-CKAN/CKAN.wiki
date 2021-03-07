@@ -116,6 +116,14 @@ For more details, see the documentation from when the console UI was created:
 
 - https://github.com/KSP-CKAN/CKAN/pull/2177
 
+#### Choosing compatible game versions
+
+1. F10
+2. Select KSP install...
+3. Pick your install
+4. Press 'e' to edit
+5. Tab a few times to get to the compatible version list
+
 ### Using the command line
 
 Advanced users might like the command line more. If you have already used package managers like pacman or apt-get, you will find ckan familiar.
