@@ -1,0 +1,1 @@
+Moved to [[Installing CKAN on Debian]]
