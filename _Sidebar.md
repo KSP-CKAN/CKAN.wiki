@@ -31,7 +31,7 @@
 ### Guides
 - [[User guide]]
 - [[Installing CKAN on Arch]]
-- [[Installing CKAN on Debian Jessie or Debian Stretch]]
+- [[Installing CKAN on Debian]]
 - [[Installing CKAN on Fedora]]
 - [[Installing CKAN on openSUSE]]
 - [[Installing CKAN on macOS]]
