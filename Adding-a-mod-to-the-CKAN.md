@@ -8,14 +8,22 @@ There are two quick-and-easy ways to request a mod be added to CKAN. Most mod au
 
 1. [Submit an issue](https://github.com/KSP-CKAN/NetKAN/issues/new?assignees=&labels=Mod-request&template=mod_request.md&title=%5BMod%5D) containing details about the mod
 2. Upload your mod to [SpaceDock](https://spacedock.info/) and check the CKAN checkbox:
-  ![SpaceDock new mod screen](https://i.imgur.com/PDjnpwJ.png)
-  ![SpaceDock Add mod to CKAN checkbox](https://i.imgur.com/FvbzLjG.png)
+
+   ![SpaceDock new mod screen](https://i.imgur.com/PDjnpwJ.png) ![SpaceDock Add mod to CKAN checkbox](https://i.imgur.com/FvbzLjG.png)
 
 Both of these options will send a request to index your mod to the CKAN team. They will review it and make any changes needed to ensure the mod will install correctly, but unless they need to ask you questions, your work is complete!
 
 If you're not the author, please contact the author and ask if it's OK with them to add the mod to CKAN before proceeding. Adding a mod to CKAN brings it to the attention of more users and can affect the maintainer's support burden, so we don't add mods against their authors' wishes.
 
 **If the author is on the [opt-out list](https://github.com/KSP-CKAN/CKAN/blob/master/policy/Opt-out-list.md), then please don't bother them at all!**
+
+# Intermediate
+
+If you'd like to customize the metadata for your mod a bit more without having to edit the raw JSON yourself, you can try our web tool for generating netkans:
+
+https://ksp-ckan.github.io/metadata-webtool/
+
+Fill in all the relevant fields and click the green button to start creating an issue for us to review.
 
 # Advanced
 
