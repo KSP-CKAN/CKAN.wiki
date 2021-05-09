@@ -28,7 +28,7 @@ It is fixed in NuGet 5.3.0, which is not released yet. You can take a look at th
 
 ### Crash while downloading multiple mods at once
 
-Accompanied by Mono.Unix.UnixIOException: Resource temporarily unavailable if run ckan in terminal.
+Accompanied by `Mono.Unix.UnixIOException: Resource temporarily unavailable` (visible when running ckan in terminal).
 
 This is due to safe limits of open file desriptors (default 1024) per user being too low for ckan to download concurently.
 Can be temporary fixed by:
