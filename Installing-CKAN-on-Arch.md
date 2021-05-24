@@ -11,16 +11,16 @@ CKAN is available in the AUR: https://aur.archlinux.org/packages/ckan/
    sudo pacman -S mono
    ```
 3. Arch's msbuild is currently broken, so you should download and run the prebuilt ckan.exe file from [the CKAN release page](https://github.com/KSP-CKAN/CKAN/releases/latest). However, if you really want to build CKAN the Arch way, keep reading for tips on how to repair your msbuild.
-4. If you haven't already, install `base-devel` and `git` so you can access packages in the Arch User Repository:
-   ```
-   sudo pacman -S --needed base-devel git
-   ```
-5. Install msbuild and copy `System.Reflection.Metadata.dll` from an OS that works, like Ubuntu (Arch's copy is too old for msbuild):
+4. Install msbuild and copy `System.Reflection.Metadata.dll` from an OS that works, like Ubuntu (Arch's copy is too old for msbuild):
    ```
    sudo pacman -S msbuild
    cd /usr/lib/mono/4.5
    sudo mv System.Reflection.Metadata.dll System.Reflection.Metadata.dll_OUTDATED_ARCH
    sudo cp /path/to/up/to/date/System.Reflection.Metadata.dll .
+   ```
+5. If you haven't already, install `base-devel` and `git` so you can access packages in the Arch User Repository:
+   ```
+   sudo pacman -S --needed base-devel git
    ```
 6. Get the CKAN AUR package and build it:
    ```
