@@ -1,4 +1,4 @@
-## AUR
+## Arch User Repository
 
 CKAN is available in the AUR: https://aur.archlinux.org/packages/ckan/
 
