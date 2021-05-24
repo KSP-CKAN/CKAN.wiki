@@ -1,3 +1,7 @@
+## Easy mode
+
+You can [install CKAN from our APT repository and let APT keep it up to date for you](https://github.com/KSP-CKAN/CKAN/blob/master/doc/apt-repo.md). This will handle dependencies automatically and add CKAN to your system menus. You can choose stable or nightly builds. (Full instructions not on wiki to stop somebody from infiltrating your system with a hostile APT key.)
+
 ## Install dependencies
 
 ### Setup Mono package repositories
