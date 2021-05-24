@@ -35,6 +35,8 @@ CKAN is available in the AUR: https://aur.archlinux.org/packages/ckan/
    sudo pacman -U ckan*.zst
    ```
 
+This will add CKAN to your system application menus, so you can run it from there.
+
 ## Run CKAN
 
 If you download the `ckan.exe` file from our release page, run it with:
