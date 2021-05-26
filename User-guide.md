@@ -17,7 +17,7 @@ Just place the executable in any folder you like: the client can manage all your
 NOTES: 
 * If you're running Ubuntu, please check out our [[Installing CKAN on Ubuntu]] guide.
 * If you're running macOS, please check out our [[Installing CKAN on macOS]] guide.
-* If you're running Archlinux, you can use [ckan](https://aur.archlinux.org/packages/ckan) or [ckan-git](https://aur.archlinux.org/packages/ckan-git) from [AUR](https://aur.archlinux.org/)
+* If you're running Archlinux, see [[Installing CKAN on Arch]]
 
 ## Using the client
 
