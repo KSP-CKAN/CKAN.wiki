@@ -40,7 +40,7 @@ Making sure the changelog is up-to-date is important for our next step, which is
 
 CKAN releases are mostly automated, but the full process is:
 
-1. Update the release number in [the changelog](https://github.com/KSP-CKAN/CKAN/blob/master/CHANGELOG.md). Releases should have an even release (patch) number. The Minor version number must be updated if the release includes any changes to the [Spec](https://github.com/KSP-CKAN/CKAN/blob/master/Spec.md)
+1. Update the release number in [the changelog](https://github.com/KSP-CKAN/CKAN/blob/master/CHANGELOG.md). Releases should have an even release (patch) number. The Minor version number must be updated if the release includes any changes to the [Spec](https://github.com/KSP-CKAN/CKAN/blob/master/Spec.md). Don't add the release name to the changelog yet.
 1. Add an entry to the [Download-Counts.md](https://github.com/KSP-CKAN/CKAN/blob/master/Download-Counts.md) file
 1. Go to [draft a new release](https://github.com/KSP-CKAN/CKAN/releases/new), fill in the version (don't forget the leading `v`; eg `v1.2.3`), and title (which is a cool release name of your choosing).
 1. We traditionally have a release picture that relates to the title. The textbox at the bottom lets you upload a picture. While it looks funny, you can use the standard `[title](url)` markdown syntax to make a link, except instead of a title you have a the image reference (`![](url...)`). If you're unsure, look at the text of a [previous release](https://github.com/KSP-CKAN/CKAN/releases/edit/v1.18.0) to see what it looks like.
@@ -48,7 +48,7 @@ CKAN releases are mostly automated, but the full process is:
 1. Copy'n'paste in the release notes for this version, usually from the changelog. Add extra notes if necessary.
 1. Add another line of three dashes, and provide attribution for the release image. Again, the updater program expects to see this.
 1. Hit the release button and celebrate!
-1. Increment the release number again so the patch number is odd for the in-development version
+1. Update changelog again: add the release name in parentheses to the previous section header and add a new section at the top of the changelog with a release number with an odd patch number for the in-development version
 
 You do not need to build the binary. [Our GitHub release work flow](https://github.com/KSP-CKAN/CKAN/actions/workflows/release.yml) will see the new tag, build a binary, run it through tests, and upload the assets when complete. Once they're uploaded, the client updater will show a new release is available to users and ask if they wish to upgrade.
 
