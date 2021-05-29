@@ -15,9 +15,12 @@ CKAN is available in the AUR: https://aur.archlinux.org/packages/ckan/
    ```
    sudo pacman -S --needed base-devel git
    ```
-5. Install msbuild and copy `System.Reflection.Metadata.dll` from the .deb package provided by mono-project.com (Arch's copy is too old for msbuild):
+5. Install msbuild:
    ```
    sudo pacman -S msbuild
+   ```
+6. Copy `System.Reflection.Metadata.dll` from the .deb package provided by mono-project.com (Arch's copy is too old for msbuild):
+   ```
    mkdir -p /tmp/mono-deb
    cd /tmp/mono-deb
    curl https://download.mono-project.com/repo/ubuntu/pool/main/m/mono/mono-roslyn_6.12.0.144-0xamarin11+ubuntu2004b1_all.deb > mono.deb
@@ -25,7 +28,7 @@ CKAN is available in the AUR: https://aur.archlinux.org/packages/ckan/
    sudo mv /usr/lib/mono/4.5/System.Reflection.Metadata.dll /usr/lib/mono/4.5/System.Reflection.Metadata.dll_OLD
    sudo cp System.Reflection.Metadata.dll /usr/lib/mono/4.5
    ```
-6. Get the CKAN AUR package and build it:
+7. Get the CKAN AUR package and build it:
    ```
    mkdir -p ~/builds
    cd ~/builds
@@ -33,7 +36,7 @@ CKAN is available in the AUR: https://aur.archlinux.org/packages/ckan/
    cd ckan
    makepkg
    ```
-7. Install the package you built:
+8. Install the package you built:
    ```
    sudo pacman -U ckan*.zst
    ```
