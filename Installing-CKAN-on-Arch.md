@@ -11,12 +11,15 @@ CKAN is available in the AUR: https://aur.archlinux.org/packages/ckan/
    sudo pacman -S mono
    ```
 3. Arch's msbuild is [currently broken (May 2021)](https://bugs.archlinux.org/task/71007), so you should download and run the prebuilt ckan.exe file from [the CKAN release page](https://github.com/KSP-CKAN/CKAN/releases/latest). However, if you really want to build CKAN the Arch way, keep reading for tips on how to repair your msbuild.
-4. Install msbuild and copy `System.Reflection.Metadata.dll` from an OS that works, like Ubuntu (Arch's copy is too old for msbuild):
+4. Install msbuild and copy `System.Reflection.Metadata.dll` from the .deb package provided by mono-project.com (Arch's copy is too old for msbuild):
    ```
    sudo pacman -S msbuild
-   cd /usr/lib/mono/4.5
-   sudo mv System.Reflection.Metadata.dll System.Reflection.Metadata.dll_OUTDATED_ARCH
-   sudo cp /path/to/up/to/date/System.Reflection.Metadata.dll .
+   mkdir -p /tmp/mono-deb
+   cd /tmp/mono-deb
+   curl https://download.mono-project.com/repo/ubuntu/pool/main/m/mono/mono-roslyn_6.12.0.144-0xamarin11+ubuntu2004b1_all.deb > mono.deb
+   ar p mono.deb data.tar.xz | tar xJf -  ./usr/lib/mono/4.5/System.Reflection.Metadata.dll --strip-components 5
+   sudo mv /usr/lib/mono/4.5/System.Reflection.Metadata.dll /usr/lib/mono/4.5/System.Reflection.Metadata.dll_OLD
+   sudo cp System.Reflection.Metadata.dll /usr/lib/mono/4.5
    ```
 5. If you haven't already, install `base-devel` and `git` so you can access packages in the Arch User Repository:
    ```
