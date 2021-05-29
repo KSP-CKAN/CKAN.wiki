@@ -41,6 +41,7 @@ Making sure the changelog is up-to-date is important for our next step, which is
 CKAN releases are mostly automated, but the full process is:
 
 1. Update the release number in [the changelog](https://github.com/KSP-CKAN/CKAN/blob/master/CHANGELOG.md). Releases should have an even release number. The Minor version number must be updated if the release includes any changes to the [Spec](https://github.com/KSP-CKAN/CKAN/blob/master/Spec.md)
+1. Add an entry to the [Download-Counts.md](https://github.com/KSP-CKAN/CKAN/blob/master/Download-Counts.md) file
 1. Go to [draft a new release](https://github.com/KSP-CKAN/CKAN/releases/new), fill in the version (don't forget the leading `v`; eg `v1.2.3`), and title (which is a cool release name of your choosing).
 1. We traditionally have a release picture that relates to the title. The textbox at the bottom lets you upload a picture. While it looks funny, you can use the standard `[title](url)` markdown syntax to make a link, except instead of a title you have a the image reference (`![](url...)`). If you're unsure, look at the text of a [previous release](https://github.com/KSP-CKAN/CKAN/releases/edit/v1.18.0) to see what it looks like.
 1. Have a line of three dashes (`---`) by themselves, with a blank line on either side, after the release image. The updater program expects to see this, so it doesn't include the image in the text-only release notes.
