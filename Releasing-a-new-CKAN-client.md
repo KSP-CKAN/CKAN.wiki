@@ -48,7 +48,6 @@ CKAN releases are mostly automated, but the full process is:
 1. Copy'n'paste in the release notes for this version, usually from the changelog. Add extra notes if necessary.
 1. Add another line of three dashes, and provide attribution for the release image. Again, the updater program expects to see this.
 1. Hit the release button and celebrate!
-1. Update changelog again: add the release name in parentheses to the previous section header and add a new section at the top of the changelog with a release number with an odd patch number for the in-development version
 
 You do not need to build the binary. [Our GitHub release work flow](https://github.com/KSP-CKAN/CKAN/actions/workflows/release.yml) will see the new tag, build a binary, run it through tests, and upload the assets when complete. Once they're uploaded, the client updater will show a new release is available to users and ask if they wish to upgrade.
 
