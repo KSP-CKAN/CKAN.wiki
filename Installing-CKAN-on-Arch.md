@@ -23,7 +23,7 @@ CKAN is available in the AUR: https://aur.archlinux.org/packages/ckan/
    ```
    mkdir -p /tmp/mono-deb
    cd /tmp/mono-deb
-   curl https://download.mono-project.com/repo/ubuntu/pool/main/m/mono/mono-roslyn_6.12.0.145-0xamarin9+ubuntu2004b1_all.deb > mono.deb
+   curl https://download.mono-project.com/repo/ubuntu/pool/main/m/mono/mono-roslyn_6.12.0.145-0xamarin11+ubuntu2004b1_all.deb > mono.deb
    ar p mono.deb data.tar.xz | tar xJf -  ./usr/lib/mono/4.5/System.Reflection.Metadata.dll --strip-components 5
    sudo mv /usr/lib/mono/4.5/System.Reflection.Metadata.dll /usr/lib/mono/4.5/System.Reflection.Metadata.dll_OLD
    sudo cp System.Reflection.Metadata.dll /usr/lib/mono/4.5
