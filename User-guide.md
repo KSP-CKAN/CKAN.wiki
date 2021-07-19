@@ -71,10 +71,10 @@ If one or more of the mods you are installing also recommends that you install o
 
 At first startup, CKAN will look for a KSP folder in the path where Steam normally stores it. If it finds one, it will use that folder. If you want to use a game folder in an alternate location, follow these steps:
 
-1. File &rarr; Manage KSP Instances
+1. File &rarr; Manage game instances
 
    ![filemenu](https://i.imgur.com/xI71nlx.png)
-2. The Manage KSP Instances window will appear. Click New KSP instance &rarr; Add Instance to CKAN
+2. The Manage Game Instances window will appear. Click New game instance &rarr; Add Instance to CKAN
 
    ![newinstmenu](https://i.imgur.com/iP7HW1a.png)
 3. A file open dialog will appear. Navigate to your KSP folder and select the buildID.txt or buildID64.txt file.
