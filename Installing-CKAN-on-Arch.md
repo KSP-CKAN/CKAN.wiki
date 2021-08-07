@@ -54,18 +54,24 @@ mono ckan.exe
 
 ## Troubleshooting
 
-### Crash while downloading multiple mods at once
+### Crash while downloading multiple mods at once (Mono.Unix.UnixIOException)
 
-Accompanied by `Mono.Unix.UnixIOException: Resource temporarily unavailable` (visible when running ckan in terminal).
-
-This is due to safe limits of open file desriptors (default 1024) per user being too low for ckan to download concurently.
-Can be temporary fixed by:
+Mono's versions 6.12.0.86 and upward, which includes the version 6.12.0.122 presents in Arch Linux' official repos as of this writing, are affected by a bug which causes CKAN to crash while downloading multiple mods at the same time, with a stack trace similar to the following:
 
 ```
-ulimit -s 32768
-ulimit -n 10240
+exception inside UnhandledException handler: (null) assembly:/usr/lib/mono/gac/Mono.Posix/4.0.0.0__0738eb9f132ed756/Mono.Posix.dll type:UnixIOException member:(null)
+[...]
+exception inside UnhandledException handler: (null) assembly:/usr/lib/mono/gac/Mono.Posix/4.0.0.0__0738eb9f132ed756/Mono.Posix.dll type:UnixIOException member:(null)
+
+[ERROR] FATAL UNHANDLED EXCEPTION: Mono.Unix.UnixIOException: Resource temporarily unavailable [EWOULDBLOCK].
+  at Mono.Unix.UnixMarshal.ThrowExceptionForLastError () [0x00005] in <7bcd6d815ebc477ab0521e0361c44f6c>:0
+  at Mono.Unix.UnixStream.Write (System.Byte[] buffer, System.Int32 offset, System.Int32 count) [0x00055] in <7bcd6d815ebc477ab0521e0361c44f6c>:0
+  at System.Windows.Forms.XplatUIX11.WakeupMain () [0x00000] in <4b6c441381804088ab0fff508a3fbabf>:0
+  at System.Windows.Forms.XplatUIX11.SendAsyncMethod (System.Windows.Forms.AsyncMethodData method) [0x00080] in <4b6c441381804088ab0fff508a3fbabf>:0
+[...]
 ```
 
-And then running ckan in the same terminal session.
+The stack trace is visible when CKAN is launched in a terminal using `mono ckan.exe`.
 
-You can also permanently change the limits according to https://wiki.archlinux.org/index.php/Limits.conf
+Unfortunately there is nothing one can do to fix this problem directly but the bug should be fixed in the next stable release of mono.
+In the mean time, one can either use the console UI which is not affected by this bug instead of the GUI or downgrade the mono package to version 6.10.0.104-1 or older.
