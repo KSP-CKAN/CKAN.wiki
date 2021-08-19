@@ -8,14 +8,14 @@
 
 ### Using CKAN
 - [[User guide]]
-- [[Adding a mod to the CKAN]]
-  - [[Suggested Tags]]
 - [[Basic Troubleshooting]]
   - [[SSL certificate errors]]
 - [[Version Rollback]]
 - [[Clean and reinstall process]]
 - [[Sharing a modlist (metapackages)]]
 - [[Adding a GitHub API authtoken]]
+- [[Adding a mod to the CKAN]]
+  - [[Suggested Tags]]
 
 ### Contributing
 - [[Build Environment]]
