@@ -19,7 +19,7 @@ If you're not the author, please contact the author and ask if it's OK with them
 
 # Intermediate
 
-If you'd like to customize the metadata for your mod a bit more without having to edit the raw JSON yourself, you can try our web tool for generating netkans:
+If you'd like to customize the metadata for your mod a bit more without having to edit the raw YAML or JSON yourself, you can try our web tool for generating netkans:
 
 https://ksp-ckan.github.io/metadata-webtool/
 
@@ -29,24 +29,24 @@ Fill in all the relevant fields and click the green button to start creating an 
 
 If you're a CKAN team member or you really want to dig in to the technical side of CKAN metadata, then keep reading. If you need help, hop on [Discord](https://discord.gg/Mb4nXQD) or [the forum thread](https://forum.kerbalspaceprogram.com/index.php?/topic/154922-*) and ask.
 
-Adding a mod to CKAN is a matter of writing a small [JSON](http://en.wikipedia.org/wiki/JSON) file to describe the mod, its relationship with other mods, and the installation process.
+Adding a mod to CKAN is a matter of writing a small [YAML](https://en.wikipedia.org/wiki/YAML) or [JSON](http://en.wikipedia.org/wiki/JSON) file to describe the mod, its relationship with other mods, and the installation process.
 
 1. Select an **identifier**; this must be a short, unique name for the mod that will identify the mod inside the system (end users will not see this name). It must only contain letters, digits, and dashes (`-`). Ideally it should match the name of the directory that you wish to copy to GameData.
+
 2. Create a file named `<identifier>.netkan`
-3. Fill in the file's contents with JSON metadata; a basic skeleton is:
-   ```json
-   {
-       "spec_version": "v1.4",
-       "identifier":   "<identifier>",
-       "license":      "<license string>",
-       "resources": {
-           "homepage": "<URL>"
-       },
-       "tags": [
-           "<tag>"
-       ]
-   }
+
+3. Fill in the file's contents with YAML or JSON metadata; a basic skeleton is:
+
+   ```yaml
+   spec_version: v1.4
+   identifier: <identifier>
+   license: <license string>
+   resources:
+     homepage: <URL>
+   tags:
+     - <tag>
    ```
+
    The `spec_version` is the version of CKAN required to read the metadata.
 
    See [the license list](https://github.com/KSP-CKAN/CKAN/blob/master/CKAN.schema#L415-L448) for values you can use for `license`.
@@ -55,69 +55,60 @@ Adding a mod to CKAN is a matter of writing a small [JSON](http://en.wikipedia.o
 
    The `tags` list contains the names of groups to which your mod should belong, which the client can use for filtering. See [[Suggested Tags]] for details.
 4. Tell CKAN how to find your mod. Usually this is done with the `$kref` property. For SpaceDock:
-   ```json
-       "$kref": "#/ckan/spacedock/123456",
+   ```yaml
+   $kref: '#/ckan/spacedock/123456'
    ```
    The number is the SpaceDock mod id from the URL for your mod.
 
    For GitHub:
-   ```json
-       "$kref": "#/ckan/github/YourUserName/YourRepositoryName",
+   ```yaml
+   $kref: '#/ckan/github/YourUserName/YourRepositoryName'
    ```
-5. Tell CKAN about your mod's compatibility. If you have a KSP-AVC .version file:
-   ```json
-       "$vref": "#/ckan/ksp-avc",
+5. Tell CKAN about your mod's compatibility. If you have a KSP-AVC .version file, only add this:
+   ```yaml
+   $vref: '#/ckan/ksp-avc'
    ```
-   If your mod is compatible with one game version:
-   ```json
-       "ksp_version": "1.9.1",
+   If you have no version file and your mod is compatible with one game version:
+   ```yaml
+   ksp_version: 1.9.1
    ```
-   If your mod is compatible with a range of versions:
-   ```json
-       "ksp_version_min": "1.8",
-       "ksp_version_max": "1.9",
+   If you have no version file and your mod is compatible with a range of versions:
+   ```yaml
+   ksp_version_min: 1.8
+   ksp_version_max: 1.9
    ```
    Note that mods hosted on SpaceDock will use the compatibility info entered into SpaceDock by default.
-5. Tell CKAN how to install your mod. If you just need it to extract a folder named after the identifier to GameData, you're done with this step. Otherwise, add one install stanza per folder to install:
-   ```json
-       "install": [
-           {
-               "find":       "FolderA",
-               "install_to": "GameData"
-           },
-           {
-               "find":       "FolderB",
-               "install_to": "GameData"
-           }
-       ],
+5. Tell CKAN how to install your mod, if needed. By default, CKAN will look for a folder named after the identifier and copy it to GameData, which is correct and sufficient for many mods. If you need something more complex, add one install stanza per folder to install:
+   ```yaml
+   install:
+     - find: FolderA
+       install_to: GameData
+     - find: FolderB
+       install_to: GameData
    ```
    **_Don't_ use this to install any mods bundled in the archive (like ModuleManager). This _will_ cause conflicts. Use a `depends` relationship instead (see next step).**
 6. Specify relationships with other mods. If your mod requires another mod to be installed to work:
-   ```json
-       "depends": [
-           { "name": "ModuleManager" }
-       ],
+   ```yaml
+   depends:
+     - name: ModuleManager
    ```
    If another mod is recommended but not required:
-   ```json
-       "recommends": [
-           { "name": "BDArmoryContinued" }
-       ],
+   ```yaml
+   recommends:
+     - name: BDArmoryContinued
    ```
    If a mod is nice to have but not recommended:
-   ```json
-       "suggests": [
-           { "name": "KerbalEngineerRedux" }
-       ],
+   ```yaml
+   suggests:
+     - name: KerbalEngineerRedux
    ```
    If your mod cannot work when another mod is installed:
-   ```json
-       "conflicts": [
-           { "name": "TweakScale" }
-       ],
+   ```yaml
+   conflicts:
+     - name: TweakScale
    ```
    In all of the above cases, the `name` field should be set to the identifier of the mod in question. You can find identifiers of active modules by searching the [status page](http://status.ksp-ckan.space/).
-7. Verify your metadata file.
+7. Verify your metadata file
    1. Download [`netkan.exe`](https://ksp-ckan.s3-us-west-2.amazonaws.com/netkan.exe)
    2. Run it to process your module:
       ```bash
@@ -141,7 +132,7 @@ Adding a mod to CKAN is a matter of writing a small [JSON](http://en.wikipedia.o
    5. Click "Propose new file"
    6. In the comment box, add a description of your mod to plus any details the CKAN team might need to know to index it correctly
    7. Click "Create pull request"
-   8. Validation checks will be run when your pull request is submitted, which will either pass with a green checkmark or fail with a red X (and an orange circle while in progress). If they fail, the errors can be viewed by clicking "Show all checks" &rarr; "Details" &rarr; "Console Output". You or a CKAN team member can then fix the errors by making further changes to the netkan file, which will re-run the validation. To re-run the validation without changing the netkan file, enter a comment of "#rebuild".
+   8. Validation checks will be run when your pull request is submitted, which will either pass with a green checkmark or fail with a red X (and an orange circle while in progress). If they fail, the errors can be viewed by clicking "Show all checks" &rarr; "Details". You or a CKAN team member can then fix the errors by making further changes to the netkan file, which will re-run the validation. To re-run the validation without changing the netkan file, use the "Re-run jobs" dropdown.
    9. Smile. A CKAN team member will review the file and either request changes or integrate your contribution into database. The mod will be listed in CKAN shortly thereafter.
 
 ## NetKAN review checklist
@@ -164,23 +155,20 @@ Sometimes your mod's metadata might need to change due to underlying changes in 
 
 In these cases you can put the version-specific metadata in your downloaded ZIP file, in a file with the `.ckan` extension. The indexing bot will read this file and add any properties it contains to that version's metadata. For example, if a new version requires Ringworld 0.1.0 and conflicts with TransferWindowPlanner, putting this file in the ZIP would take care of those requirements without affecting other versions:
 
-```json
-{
-    "spec_version": "v1.16",
-    "depends": [
-        { "name": "Ringworld", "version": "0.1.0" }
-    ],
-    "conflicts": [
-        { "name": "TransferWindowPlanner" }
-    ]
-}
+```yaml
+spec_version: v1.16
+depends:
+  - name: Ringworld
+    version: 0.1.0
+conflicts:
+  - name: TransferWindowPlanner
 ```
 
-Note that an internal `.ckan` file can only **add** properties; it cannot override or remove properties that are set in your main netkan entry!
+Note that an internal `.ckan` file can only **add** properties; it cannot override or remove properties that are set in your main netkan entry! So if you intend to specify a property in your internal `.ckan` file, make sure to leave it out of your main netkan.
 
 ## Editing tips
 
-Using a capable text editor can help you create valid JSON (the data format used for .ckan and .netkan files).
+Using a capable text editor can help you create valid YAML or JSON (the data format used for .ckan and .netkan files).
 
 GitHub's own [Atom](https://atom.io/) editor has two useful plugins, [atom-linter](https://github.com/steelbrain/atom-linter) and [linter-jsonlint](https://atom.io/packages/linter-jsonlint), which—when both are installed—will warn you about any errors. Select JSON as the grammar to use when editing .ckan and .netkan files; you configure this to happen automatically by installing the `file-types` add-on and adding this to your config.cson:
 
@@ -249,15 +237,13 @@ If you can't use Module Manager, another option is to split out the configurable
 
 A mod that wishes to provide its own complete replacement config (see [SVE-Scatterer-Config](https://github.com/KSP-CKAN/NetKAN/blob/master/NetKAN/SVE-Scatterer-Config.netkan)) can indicate in its metadata that it is capable of replacing Scatterer-config and/or Scatterer-sunflare using the `provides` property, and prevent other configs from being installed alongside it with the `conflicts` property:
 
-```json
-    "provides": [
-        "Scatterer-config",
-        "Scatterer-sunflare"
-    ],
-    "conflicts": [
-        { "name": "Scatterer-config"   },
-        { "name": "Scatterer-sunflare" }
-    ],
+```yaml
+provides:
+  - Scatterer-config
+  - Scatterer-sunflare
+conflicts:
+  - name: Scatterer-config
+  - name: Scatterer-sunflare
 ```
 
 This approach has been applied to some other mods in addition to Scatterer, such as Kerbalism and PlanetShine. Its biggest disadvantage is that it effectively freezes the directory structure of a mod as-is; if a mod author wishes to rename the swappable configuration folder, or overhaul how the mod is configured in general, then that release will fail to index in CKAN until the metadata is updated to reflect the new name (or worse, it might index successfully but then not install correctly).
