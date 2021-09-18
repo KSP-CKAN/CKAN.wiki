@@ -47,10 +47,9 @@ If it's a good idea, we'll update the list and make a plan for tagging the appro
 
 ## Example usage
 
-```xml
-"tags": [
-    "physics",
-    "parts",
-    "science"
-]
+```yaml
+tags:
+  - physics
+  - parts
+  - science
 ```
