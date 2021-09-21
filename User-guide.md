@@ -49,9 +49,11 @@ Now you can search for mods in the list using the search box on the bottom. The 
 
 ![Expanded search menu](https://user-images.githubusercontent.com/28812678/89108663-70918c80-d43a-11ea-91e2-7df9fa7aa177.png)
 
-If you can't find a mod in the list, make sure to check your filter settings. To show all indexed mods, even incompatible ones, select the "All" filter. If you also want to install an incompatible mod, see [Choosing compatible game versions](#Choosing-compatible-game-versions).
+If you can't find a mod in the list, make sure to check your filter settings. To show all indexed mods, even incompatible ones, select the "All" filter. Incompatible mods can be identified by the "-" instead of a checkbox in the first column. If you also want to install an incompatible mod, see [Choosing compatible game versions](#Choosing-compatible-game-versions).
 
 ![Filter dropdown menu](https://user-images.githubusercontent.com/28812678/89108468-1643fc00-d439-11ea-802b-e71634a99d0f.png)
+
+A mod shown with "AD" instead of a checkbox in the first column means that CKAN has detected this mod as manually installed. You can let CKAN manage it by "upgrading" the mod.
 
 To install (or remove) a mod, just tick (or untick) the corresponding checkbox. In the picture, USI Freight Transport Technologies have been chosen. A new tab now appears called "Changeset". Take note that nothing has been installed yet.
 
