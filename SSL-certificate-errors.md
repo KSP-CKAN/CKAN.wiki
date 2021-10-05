@@ -35,6 +35,8 @@ More often, these errors happen because your Mono certificate store is missing c
 
 As of February 2018, TLS errors can also occur for any GitHub download, including operations internal to CKAN such as registry updates. This is because GitHub now requires TLS 1.2, and making .NET or Mono use TLS 1.2 can be a challenge.
 
+On September 30, 2021 a significant [Let's Encrypt certificate expired](https://letsencrypt.org/docs/dst-root-ca-x3-expiration-september-2021/). This causes certificate verification failures for some clients, affecting some mod hosts but not others. Fortunately a [workaround](https://github.com/KSP-CKAN/CKAN/pull/3457) was found for systems which still include the expired certificate in their OS certificate store.
+
 Certificate errors can also be caused by general corruption of your Mono installation. At least one user had a stray `/usr/local/bin/mono` executable from version 3.10.0 that was running instead of the more recent binary at `/usr/bin/mono`. Check `mono --version` to make sure you are running at least Mono 5.
 
 ## Solutions
@@ -97,3 +99,9 @@ If you get "Couldn't retrieve the file using the supplied information." as an er
 wget -q 'http://mxr.mozilla.org/seamonkey/source/security/nss/lib/ckfw/builtins/certdata.txt?raw=1' -O "/tmp/certdata.txt"
 mozroots --import --ask-remove --file /tmp/certdata.txt
 ```
+
+### Removing expired Let's Encrypt certificates
+
+If your OS certificate store still includes the expired Let's Encrypt DST Root CA X3 certificate you may continue to experience certificate verification failures for some mod hosts (e.g.: SpaceDock) and not others (e.g.: Github). This can continue even after updating the Mono SSL certificate store as detailed above. 
+
+As a [workaround](https://github.com/KSP-CKAN/CKAN/pull/3457) this certificate can be manually removed from your OS certificate store. After the expired certificate has been removed from your OS certificate store, importing into the Mono SSL certificate store with `cert-sync` or `mozroots` as detailed above should resolve the certificate verification failures. 
