@@ -73,15 +73,13 @@ This code of conduct and its related procedures also applies to unacceptable beh
 
 ## 10. Contact info
 
-Myk Dowling, Mission Director.
+DasSkelett, Mission Director.
 
-IRC: politas on [irc.esper.net](https://esper.net)
+Email: dasskelett [at] gmail dot com
 
-Twitter: [@mykdowling](https://twitter.com/mykdowling)
+KSP Forums: [DasSkelett](https://forum.kerbalspaceprogram.com/index.php?/profile/188118-dasskelett/)
 
-KSP forums: [politas](https://forum.kerbalspaceprogram.com/index.php?/profile/119649-politas/)
-
-Email: politas@gmail.com
+Discord: DasSkelett#8907
 
 ## 11. License and attribution
 
