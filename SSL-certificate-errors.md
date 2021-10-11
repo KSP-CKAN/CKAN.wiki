@@ -104,4 +104,19 @@ mozroots --import --ask-remove --file /tmp/certdata.txt
 
 If your OS certificate store still includes the expired Let's Encrypt DST Root CA X3 certificate you may continue to experience certificate verification failures for some mod hosts (e.g.: SpaceDock) and not others (e.g.: Github). This can continue even after updating the Mono SSL certificate store as detailed above. 
 
-As a [workaround](https://github.com/KSP-CKAN/CKAN/pull/3457) this certificate can be manually removed from your OS certificate store. After the expired certificate has been removed from your OS certificate store, importing into the Mono SSL certificate store with `cert-sync` or `mozroots` as detailed above should resolve the certificate verification failures. 
+As a [workaround](https://github.com/KSP-CKAN/CKAN/pull/3457) this certificate can be manually removed from your OS certificate store. After the expired certificate has been removed from your OS certificate store, importing into the Mono SSL certificate store with `cert-sync` or `mozroots` as detailed above should resolve the certificate verification failures.
+
+#### Arch
+
+Arch has [a different structure for these settings](https://forum.kerbalspaceprogram.com/index.php?/topic/197082-ckan-the-comprehensive-kerbal-archive-network-v1304-hubble/&do=findComment&comment=4040049). Do this as root:
+
+```
+# blacklist the expired certificate
+cp /etc/ssl/certs/DST_Root_CA_X3.pem /etc/ca-certificates/trust-source/blocklist/
+
+# update the system wide trust store
+update-ca-trust
+
+# and finally sync the system trust store to mono
+cert-sync /etc/ssl/certs/ca-certificates.crt
+```
