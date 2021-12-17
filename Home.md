@@ -1,13 +1,6 @@
-### CKAN v1.30.2 (Stable Version)
+Welcome to the CKAN wiki! Everyone can contribute to improve it: please **be bold** with your edits and don't be afraid to participate!
 
-<a href="https://linkify.me/3fZPC0B"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/3fZPC0B">CKAN for Windows</a>
-
-<a href="https://github.com/KSP-CKAN/CKAN/releases"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/KSP-CKAN/CKAN/releases">CKAN for Mac</a>
-
-<a href="https://github.com/KSP-CKAN/CKAN/releases"><img src="https://www.rvmis.com/vendor/Tux.svg.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/KSP-CKAN/CKAN/releases">CKAN for Linux</a>
-
-
-
+### What is the CKAN?
 
 The Comprehensive Kerbal Archive Network is a repository of metadata about mods for Kerbal Space Program, and associated tools to work with this metadata.
 
