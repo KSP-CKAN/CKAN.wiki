@@ -15,9 +15,7 @@ A process to work around most errors caused by changing metadata is to [[clean a
 
 - Under Linux or macOS you might need to update mono's certificates. See [[SSL certificate errors]] if you encounter errors related to certificates.
 
-- As of version 1.6.6 CKAN requires a libcurl library under Linux which can be installed via apt-get in Debian derivatives and is named `libcurl4-openssl-dev`. In Fedora derivatives or other dists using RPM use `yum install libcurl-devel`
-
-- Later versions of CKAN requires .NET 4.5 when ran under Windows, make sure you have it installed and updated.
+- CKAN requires .NET 4.5 on Windows, make sure you have it installed and updated.
 
 - If you are getting a `ERROR CKAN.KSP (null) - Could not find KSP version` message and you have your ckan.exe stored somewhere other than your KSP directory, make sure you don't have a "GameData" folder in the same location. CKAN will erroneously assume there is a complete KSP installation there and fail. Put ckan.exe in its own folder and you should be right.
 
@@ -35,7 +33,12 @@ You will need to install the latest Mono release in order to use the ckan client
 
 ## I installed CKAN but some mods are marked as AD and I cannot interact with them
 
-AD stands for AutoDetected and mean CKAN has detected the mod as already installed within your GameData folder. This stems from manually installed mods and since CKAN has not installed them it will not care for them since it cannot guarantee consistency. To make mods not be AD anymore you can manually uninstall them and then install them via CKAN instead.
+AD stands for AutoDetected and mean CKAN has detected the mod as already installed within your GameData folder. This stems from manually installed mods and since CKAN has not installed them it will not care for them since it cannot guarantee consistency.  
+To convert those mods to CKAN-managed ones, you can select them for "Upgrade". If you get an error like
+
+> DLL for module X found at Y, but it's not where CKAN would install it
+
+you need to manually uninstall the mod first.
 
 ## I have a very fast broadband connection but files are downloading extremely slow
 
@@ -47,7 +50,7 @@ This can be due to many reasons:
 
 ## I get errors when I attempt to download mods
 
-All mods you download through CKAN are hosted on pages outside of CKAN's control. These include SpaceDock, Github and a variety of more or less private solutions. If a mod repeatedly fail to download the page supplying it might be down. If you get many failed downloads in a short time a good first step is to check if www.spacedock.info is up since that is one of the primary suppliers of mods through CKAN.
+All mods you download through CKAN are hosted on pages outside of CKAN's control. These include SpaceDock, Github and a variety of more or less private solutions. If a mod repeatedly fail to download the page supplying it might be down. If you get many failed downloads in a short time a good first step is to check if [spacedock.info](https://spacedock.info) is up since that is one of the primary suppliers of mods through CKAN.
 
 If you're on Linux or macOS, make sure your Mono installation is complete and fully configured.
 
