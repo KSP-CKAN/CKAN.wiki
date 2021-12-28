@@ -54,6 +54,28 @@ mono ckan.exe
 
 ## Troubleshooting
 
+### Crash while adding a new instance
+
+If you install the game by unpacking a ZIP file from the KSP Store, you may see this exception when you try to open the game folder in CKAN:
+
+```
+System.ArgumentOutOfRangeException: Valid values are between -62135596800 and 253402300799, inclusive.
+Parameter name: seconds
+  at System.DateTimeOffset.FromUnixTimeSeconds (System.Int64 seconds) [0x00043] in <62b430b945fa49a19a75382ef03e7bed>:0 
+  at System.IO.FileStatus.UnixTimeToDateTimeOffset (System.Int64 seconds, System.Int64 nanoseconds) [0x00000] in <62b430b945fa49a19a75382ef03e7bed>:0 
+  at System.IO.FileStatus.GetLastAccessTime (System.ReadOnlySpan`1[T] path, System.Boolean continueOnError) [0x00018] in <62b430b945fa49a19a75382ef03e7bed>:0 
+  at System.IO.FileSystemInfo.get_LastAccessTimeCore () [0x00011] in <62b430b945fa49a19a75382ef03e7bed>:0 
+  at System.IO.FileSystemInfo.get_LastAccessTimeUtc () [0x00000] in <62b430b945fa49a19a75382ef03e7bed>:0 
+  at System.IO.FileSystemInfo.get_LastAccessTime () [0x00000] in <62b430b945fa49a19a75382ef03e7bed>:0 
+[...]
+```
+
+This happens because the access times in the extracted directory are mangled. To fix it, you can update the timestamps from the command line with `touch`:
+
+```
+touch KSP_linux/*
+```
+
 ### Crash while downloading multiple mods at once (Mono.Unix.UnixIOException)
 
 Mono's versions 6.12.0.86 and upward, which includes the version 6.12.0.122 presents in Arch Linux' official repos as of this writing, are affected by a bug which causes CKAN to crash while downloading multiple mods at the same time, with a stack trace similar to the following:
