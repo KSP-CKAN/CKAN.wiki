@@ -27,7 +27,7 @@ Fill in all the relevant fields and click the green button to start creating an 
 
 # Advanced
 
-If you're a CKAN team member or you really want to dig in to the technical side of CKAN metadata, then keep reading. If you need help, hop on [Discord](https://discord.gg/Mb4nXQD) or [the forum thread](https://forum.kerbalspaceprogram.com/index.php?/topic/154922-*) and ask.
+If you're a CKAN team member or you really want to dig in to the technical side of CKAN metadata, then keep reading. If you need help, hop on [Discord](https://discord.gg/Mb4nXQD) or [the forum thread](https://forum.kerbalspaceprogram.com/index.php?/topic/197082-*) and ask.
 
 Adding a mod to CKAN is a matter of writing a small [YAML](https://en.wikipedia.org/wiki/YAML) or [JSON](http://en.wikipedia.org/wiki/JSON) file to describe the mod, its relationship with other mods, and the installation process.
 
