@@ -94,7 +94,7 @@ By default, CKAN requires mods to be compatible with your exact game version. Ho
 
 ![compatibility popup](https://i.imgur.com/cCfeSCh.png)
 
-However, remember that KSP often breaks mod compatibility, even between minor versions! If you install mods that are not explicitly compatible with your game version, your game may become unstable or raise error messages. Use this feature at your own risk!
+However, remember that KSP often breaks mod compatibility, even between minor versions! If you install mods that are not explicitly compatible with your game version, your game may become unstable or raise error messages. Use this feature at your own risk! Do **not** blanket-select every version!
 
 ### Using the console UI
 
