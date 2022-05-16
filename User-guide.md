@@ -121,10 +121,9 @@ For more details, see the documentation from when the console UI was created:
 #### Choosing compatible game versions
 
 1. F10
-2. Select KSP install...
-3. Pick your install
-4. Press 'e' to edit
-5. Tab a few times to get to the compatible version list
+2. Game instance settings...
+3. Tab three times to get to the compatible version list
+4. Press A and select a new version from the list to add it as compatible
 
 ### Using the command line
 
