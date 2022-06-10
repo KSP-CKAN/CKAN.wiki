@@ -1,3 +1,7 @@
+## Why is this page popping up?
+
+If this page popped up after launching CKAN, you are missing Mono! Follow the link in step 1 below to install it.
+
 ## Installing manually
 
 1. [Download and install Mono](https://www.mono-project.com/download/stable/#download-mac)
