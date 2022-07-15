@@ -54,8 +54,8 @@ You do not need to build the binary. [Our GitHub release work flow](https://gith
 ## After the release
 
 1. Post the change log to the Discord `#announcements` channel.
-1. Update the forum thread topic with the version and date of the new release.
-1. Post in the forum with release notes and a link to the releases page.
+1. Update [the forum thread](https://forum.kerbalspaceprogram.com/index.php?/topic/197082-*) topic with the version and date of the new release.
+1. Post in [the forum](https://forum.kerbalspaceprogram.com/index.php?/topic/197082-*) with release notes and a link to the releases page.
 1. Start a new "unreleased" stub in the changelog file and push the release number to the next odd integer.
 1. Congratulate yourself on a job well done!
 
