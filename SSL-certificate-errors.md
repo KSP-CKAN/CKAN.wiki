@@ -148,3 +148,10 @@ update-ca-trust
 # and finally sync the system trust store to mono
 cert-sync /etc/pki/tls/cert.pem
 ```
+
+We have had reports that some Fedora users need to use `blocklist` instead of `blacklist`; change the first step to this if it doesn't work for you at first:
+
+```sh
+curl -sSLo /etc/pki/ca-trust/source/blocklist/DST_Root_CA_X3.pem https://letsencrypt.org/certs/trustid-x3-root.pem.txt
+# Then continue with the remaining steps above
+```
