@@ -1,3 +1,7 @@
+## Easy mode
+
+You can [install CKAN from our RPM repository and let RPM keep it up to date for you](https://github.com/KSP-CKAN/CKAN/blob/master/doc/rpm-repo.md). This will handle dependencies automatically and add CKAN to your system menus. Note that only nightly builds are available yet; stable builds will begin with the release after CKAN v1.31.0. (Full instructions not on wiki to stop somebody from infiltrating your system with a hostile APT key.)
+
 ## Install using the RPM
 
 ```sh
