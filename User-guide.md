@@ -1,100 +1,82 @@
-In this page you will learn how to install CKAN and use it to install your first mod. Please note that CKAN is still under active development and that the information on this page might be out of date.
+This page explains how to use CKAN to install mods. CKAN is under development, so the information on this page might be out of date.
 
-The CKAN client is heavily inspired by the many package management utilities available on Unix platforms: you might be already familiar with one of them.
+For help with installing, see [[Home#Installing-CKAN]] or find your platform's link in the sidebar →.
 
-## Installing the client
+## Using CKAN
 
-**NOTE: If you're upgrading from a previous CKAN version you only have to replace your ckan.exe with the new one.**
+There are three ways to use the CKAN client:
 
-Installing the client is very easy: just head to our [releases](https://github.com/KSP-CKAN/CKAN/releases) and download the latest version of ckan.exe.
-
-You don't have to worry about platforms: CKAN is built using Mono, so it will work the same on Windows, Mac or Linux. Even though it's a .exe file, it will still work, thanks to Mono!
-
-Note: Mono, like .Net, runs on a VM platform similar to (and inspired by) JVM. Mono executables will run on any platform that has Mono installed, just as Java executables can be run on any platform that a JVM is present. To illustrate this, running `ckan.exe` may be performed with `mono ckan.exe`, but it is not required by most systems.
-
-Just place the executable in any folder you like: the client can manage all your KSP installations from anywhere on your disk, so you don't have to worry about its location.
-
-NOTES:
-* If you're running Ubuntu, please check out our [[Installing CKAN on Ubuntu]] guide.
-* If you're running macOS, please check out our [[Installing CKAN on macOS]] guide.
-* If you're running Archlinux, see [[Installing CKAN on Arch]]
-
-## Using the client
-
-There are three ways to use the client:
-- [Using the GUI](#Using-the-GUI) (default on Windows and Linux)
+- [Using the GUI](#Using-the-GUI) (most user friendly, default on Windows and Linux)
 - [Using the console UI](#Using-the-console-UI) (default on macOS)
-- [Using the command line](#Using-the-command-line)
+  On macOS 10.15 (Catalina) and later, this is the **default** when you double click the CKAN icon because Apple decided to sunset support for 32-bit applications, leaving no way to run WinForms apps like CKAN's GUI in Mono.
+- [Using the command line](#Using-the-command-line) (for advanced users)
 
-While the GUI is certainly the easiest option, advanced users might feel more comfortable using the command line.
+If you want to share a modlist with other people, see [[Sharing a modlist (metapackages)]].
 
 ### Using the GUI
 
-![CKAN v1.28.0 main screen](https://user-images.githubusercontent.com/28812678/89108923-0a5a3900-d43d-11ea-817f-b9d8459cff4d.png)
+To open the GUI on Windows or Linux, run the executable with no arguments.
 
-To open the GUI on Windows or Linux, run the executable you have downloaded with no arguments. From here you can:
-- See all the available packages
-- Click on a package to see its description: author, version, license, relationship with other packages, and more
-- Manage and launch any KSP installation
-
-When you first launch CKAN, it will ask if you want to use auto-updates which is recommended to always have the latest client version. After that a dialog window will appear after CKAN has scanned your system to find your KSP installation directory: if for any reason it's unable to find it on its own, or if you want to manage another installation, you can just add another using the "Add new" button. Browse to your KSP installation and select the `buildID.txt` or `buildID64.txt` file, then click `Open` (see [Adding game folders](#Adding-game-folders)).
-
-![Choose KSP install](http://i.imgur.com/iadAF2a.png)
-
-**The first thing you will want to do is to click the "Refresh" button**: this will update CKAN's registry from the online repository to refresh the list of available mods and updates.
-
-![Refresh button](https://i.imgur.com/CygwZ9p.png)
-
-Now you can search for mods in the list using the search box on the bottom. The search is not limited to identifiers and mod names, it also supports searching by relationships, authors, and more. Click on the small button right next to the search box to show these options.
-
-![Expanded search menu](https://user-images.githubusercontent.com/28812678/89108663-70918c80-d43a-11ea-91e2-7df9fa7aa177.png)
-
-If you can't find a mod in the list, make sure to check your filter settings. To show all indexed mods, even incompatible ones, select the "All" filter. Incompatible mods can be identified by the "-" instead of a checkbox in the first column. If you also want to install an incompatible mod, see [Choosing compatible game versions](#Choosing-compatible-game-versions).
-
-![Filter dropdown menu](https://user-images.githubusercontent.com/28812678/89108468-1643fc00-d439-11ea-802b-e71634a99d0f.png)
-
-A mod shown with "AD" instead of a checkbox in the first column means that CKAN has detected this mod as manually installed. You can let CKAN manage it by "upgrading" the mod.
-
-To install (or remove) a mod, just tick (or untick) the corresponding checkbox. In the picture, USI Freight Transport Technologies have been chosen. A new tab now appears called "Changeset". Take note that nothing has been installed yet.
-
-![Choose mod](https://i.imgur.com/jXa2XpA.png)
-
-When you click on the Changeset tab it will show the list of mods you have choosen as well as their dependencies. For USI Freight Transport Technologies this looks as follows.
-
-![USI FTT changeset tab](https://i.imgur.com/xwWn6m3.png)
-
-By clicking "Apply", you will start the installation of the listed mods and a new tab will open up showing download progress, download speed and any installation messages. After installation is complete everything will work out of the box!
-
-Should anything go wrong during the installation, CKAN will revert the GameData directory to its previous state, so don't worry about ruining your installation!
-
-If one or more of the mods you are installing also recommends that you install other packages you will be shown a series of dialogs where you can select them: all of these are optional, so feel free to choose what you like and ignore the rest.
+The first time you open a particular game instance in CKAN, it will ask if you want to check for updates of CKAN automatically, which is recommended so you will always have the latest client version.
 
 #### Adding game folders
 
-At first startup, CKAN will look for a KSP folder in the path where Steam normally stores it. If it finds one, it will use that folder. If you want to use a game folder in an alternate location, follow these steps:
+At first startup, CKAN will look for a KSP folder in the path where Steam normally installs it. If no such folder is found, you will need to tell CKAN where to find your copy of the game. To tell CKAN about your game folder or add more folders later:
 
-1. File &rarr; Manage game instances
+1. File &rarr; Manage game instances (the popup will appear automatically if CKAN couldn't find the game)
 
    ![filemenu](https://i.imgur.com/xI71nlx.png)
 2. The Manage Game Instances window will appear. Click New game instance &rarr; Add Instance to CKAN
 
    ![newinstmenu](https://i.imgur.com/iP7HW1a.png)
-3. A file open dialog will appear. Navigate to your KSP folder and select the buildID.txt or buildID64.txt file.
+3. A file open dialog will appear. Navigate to your KSP folder and select the `buildID.txt` or `buildID64.txt` file.
 
    ![fileopendialog](https://i.imgur.com/7QFypx3.png)
-4. Click Open. Your new game folder will be added to the list that CKAN knows about.
+4. Click Open. The game folder will be added to CKAN's list of known game folders.
 5. If you want CKAN to use this folder at startup, select it in the list and check the "Set as default" checkbox
 6. Click the Select button and enjoy!
 
+#### Main mod list
+
+The main screen of the GUI is the list of mods. Click on a mod to see its description, author, version, compatibility, license, relationships with other mods, and more:
+
+![CKAN v1.28.0 main screen](https://user-images.githubusercontent.com/28812678/89108923-0a5a3900-d43d-11ea-817f-b9d8459cff4d.png)
+
+**The first thing you will want to do is to click the "Refresh" button.** This will update CKAN's registry from the online repository to refresh the list of available mods and updates.
+
+![Refresh button](https://i.imgur.com/CygwZ9p.png)
+
+Now you can search for mods in the list using the search box at the top. The search looks at identifiers and mod names by default, but it also supports searching by relationships, authors, and more. Click on the small button right next to the search box to show these options.
+
+![Expanded search menu](https://user-images.githubusercontent.com/28812678/89108663-70918c80-d43a-11ea-91e2-7df9fa7aa177.png)
+
+If you can't find a mod in the list, check your current search filter. To show all indexed mods, even incompatible ones, select the "All" filter. Incompatible mods can be identified by the "-" instead of a checkbox in the first column. If you also want to install an incompatible mod, see [Choosing compatible game versions](#Choosing-compatible-game-versions).
+
+![Filter dropdown menu](https://user-images.githubusercontent.com/28812678/89108468-1643fc00-d439-11ea-802b-e71634a99d0f.png)
+
+A mod shown with "AD" instead of a checkbox in the first column means that CKAN has detected this mod as manually installed. You can let CKAN manage it by "upgrading" the mod.
+
+To install or remove a mod, tick or untick the leftmost checkbox in its row. Below, USI Freight Transport Technologies has been chosen. A new tab now appears called "Changeset". Take note that nothing has been installed yet.
+
+![Choose mod](https://i.imgur.com/jXa2XpA.png)
+
+When you click Apply changes or choose the Changeset tab it will show the list of mods you have choosen as well as their dependencies. For USI Freight Transport Technologies this looks as follows:
+
+![USI FTT changeset tab](https://i.imgur.com/xwWn6m3.png)
+
+Click "Apply" to start the installation of the listed mods. If one or more of the mods you are installing also recommends that you install other mods, you will be shown a dialog where you can select them. All of these are optional, so choose what you like and ignore the rest.
+
+After recommendations (if applicable), a new tab will open showing download progress, download speed and any installation messages. After installation is complete, you are ready to run the game with your chosen mods. Should anything go wrong during the installation, CKAN will revert the GameData directory to its previous state, so don't worry about ruining your game.
+
 #### Choosing compatible game versions
 
-By default, CKAN requires mods to be compatible with your exact game version. However, version compatibility is a fuzzy concept, and sometimes a mod may work with more versions than are currently reflected in CKAN. If you wish to make the requirement less strict, you can select additional game versions to be considered compatible:
+CKAN keeps track of which game versions each mod supports, according to the mod authors. By default, CKAN requires mods to be known compatible with your exact game version to be installed. However, version compatibility is a fuzzy concept, and sometimes a mod may work with more versions than are currently reflected in CKAN. If you wish to make the requirement less strict, you can select additional game versions to be considered compatible:
 
 ![menu option](https://i.imgur.com/9YHGB7D.png)
 
 ![compatibility popup](https://i.imgur.com/cCfeSCh.png)
 
-However, remember that KSP often breaks mod compatibility, even between minor versions! If you install mods that are not explicitly compatible with your game version, your game may become unstable or raise error messages. Use this feature at your own risk! Do **not** blanket-select every version!
+Remember that KSP often breaks mod compatibility, even between minor versions! If you install mods that are not explicitly compatible with your game version, your game may become unstable or raise error messages. Use this feature at your own risk! Do **not** blanket-select every version!
 
 ### Using the console UI
 
@@ -103,8 +85,6 @@ You can start the console UI by opening a terminal and running:
 ```
 ckan consoleui
 ```
-
-On macOS 10.15 (Catalina) and later, console UI is the **default** when you double click the CKAN icon because Apple decided to sunset support for 32-bit applications, leaving no way to run WinForms apps like CKAN's GUI in Mono.
 
 In general the console UI obeys conventions of DOS applications from the early 1990s. The bottom line of the window describes keystrokes that are currently available, in addition to:
 
@@ -126,6 +106,21 @@ For more details, see the documentation from when the console UI was created:
 4. Press A and select a new version from the list to add it as compatible
 
 ### Using the command line
+
+On Windows, follow the instructions from [this awesome reddit comment](https://www.reddit.com/r/KerbalSpaceProgram/comments/2m9hyl/the_comprehensive_kerbal_archive_network_ckan_mod/cm2qmg4):
+
+1. In the folder where the .exe lives go up one folder
+2. Hold shift and right-click the folder you just left
+3. Click "Open command window here"
+4. Type `ckan.exe help` to get started
+
+On Linux or macOS, open a new terminal window, navigate to the folder where you placed `ckan.exe`, and run:
+
+```
+mono ckan.exe help
+```
+
+Note: on Windows, you don't need Mono provided you have the .NET framework installed (and you most likely have it by default).
 
 Advanced users might like the command line more. If you have already used package managers like pacman or apt-get, you will find ckan familiar.
 
@@ -150,6 +145,16 @@ Here are the commands you will need the most:
 To see the full list of available commands, just run
 
 	ckan.exe help
+
+### Disk space management
+
+There are three ways CKAN can run out of disk space:
+
+- If your `%TEMP%` (Windows) or `/tmp` (Linux or macOS) folder fills up
+- If your download cache fills up (chosen in the CKAN settings)
+- If your game folder fills up
+
+Depending on how your system is configured, these might all be on the same drive, or each may be on a different device with its own separate free space. There is an option for clearing the cache in the CKAN settings, and you can also specify a maximum cache size to avoid running out of space (CKAN will purge the oldest file when it reaches this limit).
 
 ## Logging
 

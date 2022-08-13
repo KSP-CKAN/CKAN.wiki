@@ -38,7 +38,7 @@ Note that not all manually installed mods can be autodetected. CKAN considers a 
 
 ## I have a very fast broadband connection but files are downloading extremely slow
 
-This can be due to many reasons: 
+This can be due to many reasons:
 
 - If you are installing very many or large mods at once the supplier of those mods might throttle your download speed (this is known to sometimes happen while downloading many mods at once from Github repositories). Since CKAN cache all your finished downloads it can at times help to cancel the download, wait a few minutes and then try again. You will not have to redownload finished downloads from the previous session.
 
@@ -60,20 +60,3 @@ Apparently Mono installations don't always come with as much locale support as w
 ```
 sudo apt-get install libmono-i18n-west2.0-cil libmono-i18n-west4.0-cil
 ```
-
-## How to get to the command prompt
-
-On Windows, follow the instructions from [this awesome reddit comment](https://www.reddit.com/r/KerbalSpaceProgram/comments/2m9hyl/the_comprehensive_kerbal_archive_network_ckan_mod/cm2qmg4):
-
-1. In the folder where the .exe lives go up one folder.
-2. Hold shift and right-click the folder you just left.
-3. Select "open command window here"
-4. Type `ckan.exe help` to get started!
-
-On Linux or macOS, open a new terminal window, navigate to the folder where you placed `ckan.exe`, and run:
-
-```
-mono ckan.exe help
-```
-
-Note: on Windows, you don't need Mono provided you have the .NET framework installed (and you most likely have it by default).
