@@ -71,9 +71,8 @@ Catching exceptions that you expect is a very good idea, but don't catch *all* e
 
 ## If you need help, ask!
 
-Don't hesitate to ask for assistance if you need it. Our IRC channel (#ckan on irc.esper.net) or [Discord Server](https://discord.gg/Mb4nXQD) is a good place to start, but you can also ask in whichever issue is relevant.
+Don't hesitate to ask for assistance if you need it. Our IRC channel (#ckan on irc.esper.net) or [Discord server](https://discord.gg/Mb4nXQD) is a good place to start, but you can also ask in whichever issue is relevant.
 
 ## Don't worry about screwing up
 
 These are guidelines only. They're intended to help produce better software, and provider a nicer experience for everyone on the CKAN project, but you're not expected to follow them rigorously. Don't worry if you forget one, or need to bend the rules a little to get things done. We'd rather have your contributions than not have you at all!
-

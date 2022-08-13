@@ -170,16 +170,6 @@ Note that an internal `.ckan` file can only **add** properties; it cannot overri
 
 Using a capable text editor can help you create valid YAML or JSON (the data format used for .ckan and .netkan files).
 
-GitHub's own [Atom](https://atom.io/) editor has two useful plugins, [atom-linter](https://github.com/steelbrain/atom-linter) and [linter-jsonlint](https://atom.io/packages/linter-jsonlint), which—when both are installed—will warn you about any errors. Select JSON as the grammar to use when editing .ckan and .netkan files; you configure this to happen automatically by installing the `file-types` add-on and adding this to your config.cson:
-
-```cson
-  "file-types":
-    ckan: "source.json"
-    netkan: "source.json"
-```
-
-Some useful snippets to add to Atom for netkan files [can be found in this gist](https://gist.github.com/Cphoenix/4e907385f9cca8afc0bea1baf4426bc4).
-
 # Troubleshooting
 
 ## Bot status

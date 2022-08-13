@@ -46,39 +46,44 @@ You can find all relevant code for this section in [master/CKAN/Core](https://gi
 [Here is a graph that contains all of the core classes and their relationships](http://i.imgur.com/o9jQxau.png). Don't be intimidated by the amount of classes, CKAN's core is very understandable when you are aware of the important stuff. So, here's the important stuff (in no particular order):
 
 #### Module ([Module.cs](https://github.com/KSP-CKAN/CKAN/blob/master/Core/Types/Module.cs))
-* A base class for modules. 
+
+* A base class for modules.
 * Strongly- typed representation of CKAN metadata.
 * Modules are uniquely identified by their `string identifier` field, two different mods cannot have the same identifier (this is enforced at repository level)
 * Contains accessors for all schema fields, for example:
 
   ```csharp
   CkanModule mod = ...;
-  Console.WriteLine(mod.download); 
+  Console.WriteLine(mod.download);
   ```
   will print the download URL for a mod. Note that optional fields in the schema can result in `null` values, so remember to check!
 
-#### CkanModule ([Module.cs](https://github.com/KSP-CKAN/CKAN/blob/master/Core/Types/Module.cs))
+#### CkanModule ([CkanModule.cs](https://github.com/KSP-CKAN/CKAN/blob/master/Core/Types/CkanModule.cs))
+
 * A concrete instance of a CKAN module.
 * Inherits from `Module` and allows converting JSON to a CkanModule and vice versa.
 * Available `CkanModule`s are generated at run-time by JSON- parsing repository- obtained .ckan metadata files and are located in the `Registry`.
 * This class will probably get merged with Module as we [phase out bundles](https://github.com/KSP-CKAN/CKAN/issues/113)
 
 #### Registry ([Registry.cs](https://github.com/KSP-CKAN/CKAN/blob/master/Core/Registry/Registry.cs))
+
 * Represents a database of modules
-* The two important fields are two dictionaries - `available_modules` and `installed_modules`. Both are indexed by a module identifier. 
+* The two important fields are two dictionaries - `available_modules` and `installed_modules`. Both are indexed by a module identifier.
 * `available_modules` is a dictionary mapping a `string` module identifier to an `AvailableModule` ([AvailableModule.cs](https://github.com/KSP-CKAN/CKAN/blob/master/Core/Registry/AvailableModule.cs)) instance. This is the list of all modules currently available in the repository. `AvailableModule` is a helper class that tracks module versions. This allows multiple versions of a single mod to co-exist in the repository. A call to `AvailableModule.Latest(KSPVersion kspVersion)` will produce a CkanModule compatible with the given KSP version (or throw if no such version exists)
 * `installed_modules` tracks all CKAN installed modules. It uses the `InstalledModule`([InstalledModule.cs](https://github.com/KSP-CKAN/CKAN/blob/master/Core/Registry/InstalledModule.cs)) class which contains a list of installed files and a `Module` instance.
 
 #### RegistryManager ([RegistryManager.cs](https://github.com/KSP-CKAN/CKAN/blob/master/Core/Registry/RegistryManager.cs))
+
 * Singleton, use RegistryManager.Instance()
 * Holds the current registry and provides methods for serialization
 * In most cases you will need the `registry` field which is the current `Registry`
 
 ####  ModuleInstaller ([ModuleInstaller.cs](https://github.com/KSP-CKAN/CKAN/blob/master/Core/Registry/RegistryManager.cs))
+
 * Singleton, use ModuleInstaller.Instance
 * Contains all the logic for installing, updating and uninstalling modules
 * Important public functions are `IsCached`, `InstallList`, `Uninstall`
-* `InstallList` is what the clients call to install mods. It resolves dependencies according to `RelationshipResolverOptions`, downloads the data and performs the necessary file operations. 
+* `InstallList` is what the clients call to install mods. It resolves dependencies according to `RelationshipResolverOptions`, downloads the data and performs the necessary file operations.
 * `Uninstall` will automatically uninstall mods that depend on whatever you're uninstalling unless you explicitly tell it not to.
 
 #### KSP
@@ -92,6 +97,7 @@ You can find all relevant code for this section in [master/CKAN/Core](https://gi
 #### Repo
 
 #### FilesystemTransaction ([TransactionalFilesystem.cs](https://github.com/KSP-CKAN/CKAN/blob/master/CKAN/CKAN/TransactionalFilesystem.cs))
+
 * Enables filesystem operations in an atomic fashion
 * Allows us to manipulate files without worrying about incomplete changes due to run- time errors.
 * You can use it by instantiating a new `FilesystemTransaction` object, then using its methods `OpenFileWrite`, `RemoveFile`, `CreateDirectory`, `DeleteDirectory`. To actually apply all the operations, call `Commit()`. It's useful to `Rollback()` if you're sure to roll back a transaction, but it's not necessary, not calling `Commit()` is enough to be sure you haven't done any damage to the user's files
@@ -99,8 +105,9 @@ You can find all relevant code for this section in [master/CKAN/Core](https://gi
 * Isn't actually atomic, most filesystems and/or hardware don't support it. It just queues all operations and then executes them at once on `Commit()`
 
 #### User ([User.cs](https://github.com/KSP-CKAN/CKAN/blob/master/Core/User.cs))
+
 * The User class allows interaction with the User from core code
-* Works in both the command-line and GUI clients 
+* Works in both the command-line and GUI clients
 * `WriteLine` displays a message to the user
 * `YesNo` displays a message and a Yes/No prompt
 * `Error` displays an error
@@ -108,14 +115,14 @@ You can find all relevant code for this section in [master/CKAN/Core](https://gi
 
 ### Logging
 
-We use log4net for logging. 
+We use log4net for logging.
 
 ### Command-line client
 
 The command-line client resides in [CmdLine/Main.cs](https://github.com/KSP-CKAN/CKAN/blob/master/Cmdline/Main.cs). This is the place to look if you wish to know how a particular feature works or if you're just starting to read the code.
 
 ### GUI client
-The GUI client is sadly much more complicated than the command-line one, mostly because 90% of it is interface code with WindowsForms and the window designs themselves. The GUI is done in Visual Studio and although there are other WindowsForms editors, they have not been tested with CKAN (tell us if they work :P). 
+The GUI client is sadly much more complicated than the command-line one, mostly because 90% of it is interface code with WindowsForms and the window designs themselves. The GUI is done in Visual Studio and although there are other WindowsForms editors, they have not been tested with CKAN (tell us if they work :P).
 
 ### CKAN Tools
 
@@ -125,7 +132,7 @@ See also the wiki on [[Build Environment]].
 
 ### Linux-based operating systems
 
-You will need at least [MonoDevelop](http://monodevelop.com/) and [Mono](http://www.mono-project.com/) to be able to open and build the CKAN.sln file.  MonoDevelop aims to be a full C#- capable IDE similarly to Visual Studio and comes with an editor, compiler and debugger.
+You will need at least [MonoDevelop](http://monodevelop.com/) and [Mono](http://www.mono-project.com/) to be able to open and build the CKAN.sln file. MonoDevelop aims to be a full C#- capable IDE similarly to Visual Studio and comes with an editor, compiler and debugger.
 
 Run the included `build` script to download all the dependencies via the [NuGet](https://docs.microsoft.com/en-us/nuget/what-is-nuget) packaging system and build CKAN and NetKAN with the [Cake](https://cakebuild.net/) build system.
 
@@ -133,10 +140,10 @@ Run the included `build` script to download all the dependencies via the [NuGet]
 
 You most likely want to use [Visual Studio](http://www.visualstudio.com/). Although proprietary, the [Express version](http://www.visualstudio.com/en-us/products/visual-studio-express-vs.aspx) is fully capable (same compiler as the other versions) and comes at zero cost. As an alternative, you can also use MonoDevelop on Windows.
 
-First thing you will have to do is [clone](https://help.github.com/articles/cloning-a-repository/) CKAN's [master branch](https://github.com/KSP-CKAN/CKAN.git). 
+First thing you will have to do is [clone](https://help.github.com/articles/cloning-a-repository/) CKAN's [master branch](https://github.com/KSP-CKAN/CKAN.git).
 
 ## Communication with other contributors
 
-All contributors hang out in our [Discord Server](https://discord.gg/Mb4nXQD)
+All contributors hang out in our [Discord server](https://discord.gg/Mb4nXQD)
 
 Come and talk to us :)

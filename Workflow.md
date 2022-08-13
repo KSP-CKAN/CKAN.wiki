@@ -1,4 +1,4 @@
-# Setting up the environment (Forking).
+# Setting up the environment (Forking)
 
 The best way to work on the CKAN project is to [fork the project](https://github.com/KSP-CKAN/CKAN/fork) and clone it from your own github account. Then you can just clone the files onto your local machine:
 
@@ -24,8 +24,10 @@ To keep your forked sub-projects up to date is pretty straight forward from here
 
 This will pull the changes from upstream (the CKAN repositories), merge them into your master branch, and push the changes to your github fork.
 
-# Working on the code (Branches).
+# Working on the code (Branches)
+
 Try to create a branch for each feature/issue you work on. This allows for separate pull requests for each feature/issue.
+
 ```bash
 > git checkout -b 999_fix_thing
 Switched to a new branch '999_fix_thing'
@@ -35,7 +37,7 @@ Switched to a new branch '999_fix_thing'
  1 file changed, 1 insertion(+)
  create mode 100644 thing.pl
 
-> git push origin 999_fix_thing 
+> git push origin 999_fix_thing
 Counting objects: 3, done.
 Delta compression using up to 4 threads.
 Compressing objects: 100% (2/2), done.

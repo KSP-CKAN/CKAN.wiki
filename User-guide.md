@@ -14,7 +14,7 @@ Note: Mono, like .Net, runs on a VM platform similar to (and inspired by) JVM. M
 
 Just place the executable in any folder you like: the client can manage all your KSP installations from anywhere on your disk, so you don't have to worry about its location.
 
-NOTES: 
+NOTES:
 * If you're running Ubuntu, please check out our [[Installing CKAN on Ubuntu]] guide.
 * If you're running macOS, please check out our [[Installing CKAN on macOS]] guide.
 * If you're running Archlinux, see [[Installing CKAN on Arch]]
@@ -199,4 +199,4 @@ tl;dr: Use INFO.
 
 You can [click here](https://github.com/KSP-CKAN/CKAN/issues?q=is%3Aopen+is%3Aissue+label%3Abug) to see a list of all issues we're currently tracking that we have confirmed as bugs. To see all issues (confirmed and unconfirmed bugs alike) [click here](https://github.com/KSP-CKAN/CKAN/issues).
 
-If you have any trouble, remember that we are happy to help you on the [Discord Server](https://discord.gg/Mb4nXQD)!
+If you have any trouble, remember that we are happy to help you on the [Discord server](https://discord.gg/Mb4nXQD)!
