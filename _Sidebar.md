@@ -21,7 +21,7 @@
 ### Using CKAN
 
 - [[User guide]]
-- [[Basic Troubleshooting]]
+- [[Troubleshooting]]
   - [[SSL certificate errors]]
 - [[Version Rollback]]
 - [[Clean and reinstall process]]
