@@ -1,44 +1,38 @@
 This page will supply you with basic troubleshooting advice to get CKAN running on the off chance that it doesn't work out of the box as well as attempt to answer some frequent questions. Note that this page is an eternal work in progress and might lack answers to certain problems or have notes of additions to be made.
-A process to work around most errors caused by changing metadata is to [[clean and reinstall your KSP installation|Clean and reinstall process]].
+
+Some problems may be solved by the [[clean and reinstall your KSP installation|Clean and reinstall process]].
 
 ## CKAN won't start
 
 - If you are on an macOS or Linux system first of all make sure that you have [the latest version of Mono](http://www.mono-project.com/download/). This also applies if you are getting the `Error in autoupdate: Error getting response stream (Write: The authentication or decryption has failed.): SendFailure` message on startup.
 
-  *You can check your current version with `mono --version` in a terminal of your choice*
-
-- If you are on macOS Catalina or later, [the GUI is no longer functional](https://github.com/KSP-CKAN/CKAN/issues/2272). Use CKAN v1.26.6 or later, which defaults to the console UI.
-
-- Try [redownloading the ckan.exe](https://github.com/KSP-CKAN/CKAN/releases/latest) and running it again.
-
-- Put the ckan.exe inside your KSP root directory and try running it from there if you aren't already doing so
+  - You can check your current version with `mono --version` in a terminal of your choice*
 
 - Under Linux or macOS you might need to update mono's certificates. See [[SSL certificate errors]] if you encounter errors related to certificates.
 
-- CKAN requires .NET 4.5 on Windows, make sure you have it installed and updated.
+- CKAN requires .NET 4.5 or later on Windows, make sure you have it installed and updated.
 
 - If you are getting a `ERROR CKAN.KSP (null) - Could not find KSP version` message and you have your ckan.exe stored somewhere other than your KSP directory, make sure you don't have a "GameData" folder in the same location. CKAN will erroneously assume there is a complete KSP installation there and fail. Put ckan.exe in its own folder and you should be right.
 
-## CKAN throws a "ModuleNotFound" Kraken every time I try to do anything
-
-CKAN may have a corrupted download of the main repository metadata. Try running this before raising a bug report:
-
-`ckan.exe update`
- 
 ## I'm on Unix, I cannot run .exe files!
 
-You can with this one, because ckan is magic! More seriously, the ckan client is built using [Mono](http://www.mono-project.com/), which makes it a cross-platform executable.
+You can with this one, because CKAN is magic! More seriously, the CKAN client is built using [Mono](http://www.mono-project.com/), which makes it a cross-platform executable.
 
-You will need to install the latest Mono release in order to use the ckan client on a Unix platform.
+You will need to install the latest Mono release in order to use the CKAN client on a Unix platform.
+
+## No GUI on macOS
+
+On macOS Catalina (10.15) or later, when you double click CKAN.app, it will open the console UI, because the WinForms GUI is no longer functional due to [Apple removing 32-bit](https://github.com/KSP-CKAN/CKAN/issues/2272) support.
 
 ## I installed CKAN but some mods are marked as AD and I cannot interact with them
 
-AD stands for AutoDetected and mean CKAN has detected the mod as already installed within your GameData folder. This stems from manually installed mods and since CKAN has not installed them it will not care for them since it cannot guarantee consistency.  
-To convert those mods to CKAN-managed ones, you can select them for "Upgrade". If you get an error like
+AD stands for AutoDetected and means CKAN has detected the mod as manually installed installed. Since CKAN has not installed them, it will not care for them since it cannot guarantee consistency.
+
+To convert those mods to CKAN-managed ones, you can select them for "Upgrade". If you get an error like:
 
 > DLL for module X found at Y, but it's not where CKAN would install it
 
-you need to manually uninstall the mod first.
+... you need to manually uninstall the mod first.
 
 ## I have a very fast broadband connection but files are downloading extremely slow
 
@@ -50,34 +44,22 @@ This can be due to many reasons:
 
 ## I get errors when I attempt to download mods
 
-All mods you download through CKAN are hosted on pages outside of CKAN's control. These include SpaceDock, Github and a variety of more or less private solutions. If a mod repeatedly fail to download the page supplying it might be down. If you get many failed downloads in a short time a good first step is to check if [spacedock.info](https://spacedock.info) is up since that is one of the primary suppliers of mods through CKAN.
+All mods you download through CKAN are hosted on pages outside of CKAN's control. These include SpaceDock, GitHub, and a variety of more or less private solutions. If a mod repeatedly fail to download, the page supplying it might be down. If you get many failed downloads in a short time a good first step is to check if [SpaceDock](https://spacedock.info/) is up, since it is one of the primary suppliers of mods through CKAN.
 
 If you're on Linux or macOS, make sure your Mono installation is complete and fully configured.
 
 - [Update your version of `libmono-*security`](https://github.com/KSP-CKAN/CKAN/issues/2527#issuecomment-426474063)
 - [Update the files in `/etc/mono` with your OS's packaging system](https://github.com/KSP-CKAN/CKAN/issues/2542#issuecomment-431645456)
 
-## When attempting to download and install a lot of mods I get 403 errors
-
-If these errors are pointed towards GitHub adresses it's because GitHub has a limit of downloads per amount of time. If you're on a fast connection (or unlucky) you might hit that limit. All finished downloads will be cached within CKAN and the easiest way to get around the 403s is to wait some time and then attempt the installation again. 403s will make CKAN stop the installation of all mods in the current batch as to make sure that your GameData folder isn't corrupted.
-
-## I get a `System.InvalidCastException` on Linux. Help!
-
-Alas, you may have hit [this bug](https://bugzilla.novell.com/show_bug.cgi?id=648403). You'll have to use the command-line for now, or update your version of Mono.
-
 ## I get a CodePage 437 not supported error
 
-Apparently mono installations don't come with as much locale support as we expect! If you're on a Ubuntu/Mint/Debian machine, try:
+Apparently Mono installations don't always come with as much locale support as we expect by default! If you're on a Ubuntu/Mint/Debian machine, try:
 
-`sudo apt-get install libmono-i18n-west2.0-cil libmono-i18n-west4.0-cil`
+```
+sudo apt-get install libmono-i18n-west2.0-cil libmono-i18n-west4.0-cil
+```
 
-## GUI won't work on macOS, I get a big scary message (or nothing happens at all)!
-
-If this mentions an `InvalidCastException`, you're likely experiencing an issue with Mono, if you haven't already [update to the latest version of Mono](http://www.mono-project.com/download/#download-mac).
-
-If nothing happens at all when you double click CKAN.app and you are on macOS Catalina or later, you should upgrade to CKAN v1.26.6 or later. It will default to the console UI, because the GUI is no longer functional due to [Apple removing 32-bit](https://github.com/KSP-CKAN/CKAN/issues/2272) support on 10.15+.
-
-## Okay, how do I get to the command prompt?
+## How to get to the command prompt
 
 On Windows, follow the instructions from [this awesome reddit comment](https://www.reddit.com/r/KerbalSpaceProgram/comments/2m9hyl/the_comprehensive_kerbal_archive_network_ckan_mod/cm2qmg4):
 
@@ -86,7 +68,7 @@ On Windows, follow the instructions from [this awesome reddit comment](https://w
 3. Select "open command window here"
 4. Type `ckan.exe help` to get started!
 
-On Linux or macOS, open a new terminal window and navigate to the folder where you placed `ckan.exe` and run:
+On Linux or macOS, open a new terminal window, navigate to the folder where you placed `ckan.exe`, and run:
 
 ```
 mono ckan.exe help
