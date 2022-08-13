@@ -4,7 +4,6 @@
 
 - [[About]]
   - [[How does CKAN work]]
-- [[Code of conduct]]
 - [[FAQ]]
 
 ### Installing CKAN
@@ -31,6 +30,7 @@
 
 ### Contributing
 
+- [[Code of conduct]]
 - [[Adding a mod to the CKAN]]
   - [[Suggested Tags]]
 - [[Building CKAN]]
