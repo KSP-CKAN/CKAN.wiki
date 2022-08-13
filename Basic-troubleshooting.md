@@ -6,7 +6,7 @@ Some problems may be solved by the [[clean and reinstall your KSP installation|C
 
 - If you are on an macOS or Linux system first of all make sure that you have [the latest version of Mono](http://www.mono-project.com/download/). This also applies if you are getting the `Error in autoupdate: Error getting response stream (Write: The authentication or decryption has failed.): SendFailure` message on startup.
 
-  - You can check your current version with `mono --version` in a terminal of your choice*
+  *You can check your current version with `mono --version` in a terminal of your choice*
 
 - Under Linux or macOS you might need to update mono's certificates. See [[SSL certificate errors]] if you encounter errors related to certificates.
 
