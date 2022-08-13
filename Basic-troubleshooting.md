@@ -34,6 +34,8 @@ To convert those mods to CKAN-managed ones, you can select them for "Upgrade". I
 
 ... you need to manually uninstall the mod first.
 
+Note that not all manually installed mods can be autodetected. CKAN considers a mod to be manually installed if and only if it finds a DLL file that it didn't install with a filename matching the module's identifier in the CKAN metadata (plus some optional version info). For example, if you manually install `ModuleManager.4.2.2.dll` in your GameData folder, CKAN will consider `ModuleManager` to be manually installed. This means that CKAN cannot autodetect mods without plugins or mods where the plugin name does not match the identifier. If you are a mod author interested in renaming your DLL to help with autodection of your mod, we would be happy to help you figure out your mod's identifier.
+
 ## I have a very fast broadband connection but files are downloading extremely slow
 
 This can be due to many reasons: 
