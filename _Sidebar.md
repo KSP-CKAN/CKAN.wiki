@@ -1,12 +1,26 @@
-## [[Home|Home]]
+## [[Home]]
 
 ### About CKAN
+
 - [[About]]
+  - [[How does CKAN work]]
 - [[Code of conduct]]
-- [[How does CKAN work]]
 - [[FAQ]]
 
+### Installing CKAN
+
+- [[Installing CKAN on Windows]]
+- [[Installing CKAN on macOS]]
+- Installing CKAN on Linux:
+  - [[Installing CKAN on Arch]]
+  - [[Installing CKAN on Debian]]
+  - [[Installing CKAN on Fedora]]
+  - [[Installing CKAN on openSUSE]]
+  - [[Installing CKAN on Solus]]
+  - [[Installing CKAN on Ubuntu]]
+
 ### Using CKAN
+
 - [[User guide]]
 - [[Basic Troubleshooting]]
   - [[SSL certificate errors]]
@@ -14,10 +28,12 @@
 - [[Clean and reinstall process]]
 - [[Sharing a modlist (metapackages)]]
 - [[Adding a GitHub API authtoken]]
-- [[Adding a mod to the CKAN]]
-  - [[Suggested Tags]]
 
 ### Contributing
+
+- [[Adding a mod to the CKAN]]
+  - [[Suggested Tags]]
+- [[Building CKAN]]
 - [[Build Environment]]
 - [[New Developers' Guide]]
 - [[Developers' Guide]]
@@ -26,17 +42,3 @@
 - [[Metadata labeling guide]]
 - [[Logging and user interaction]]
 - [[Releasing a new CKAN client]]
-
-### Guides
-- [[User guide]]
-- [[Installing CKAN on Arch]]
-- [[Installing CKAN on Debian]]
-- [[Installing CKAN on Fedora]]
-- [[Installing CKAN on openSUSE]]
-- [[Installing CKAN on macOS]]
-- [[Installing CKAN on Solus]]
-- [[Installing CKAN on Ubuntu]]
-- [[Installing CKAN on Windows]]
-- [[Installing CKAN on Windows XP (Unsupported)]]
-- [[Building CKAN]]
-- [[Guide to developing CKAN GUI plugins]] ([Plugin samples](https://github.com/AlexanderDzhoganov/CKAN-GUI-plugin-samples))
