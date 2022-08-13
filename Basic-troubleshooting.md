@@ -24,15 +24,15 @@ You will need to install the latest Mono release in order to use the CKAN client
 
 On macOS Catalina (10.15) or later, when you double click CKAN.app, it will open the console UI, because the WinForms GUI is no longer functional due to [Apple removing 32-bit](https://github.com/KSP-CKAN/CKAN/issues/2272) support.
 
-## I installed CKAN but some mods are marked as AD and I cannot interact with them
+## Some mods are marked as "AD"
 
-AD stands for AutoDetected and means CKAN has detected the mod as manually installed installed. Since CKAN has not installed them, it will not care for them since it cannot guarantee consistency.
+AD stands for "Auto-Detected" and means CKAN has detected the mod as manually installed installed. CKAN will not automatically update such mods because it cannot guarantee consistency.
 
-To convert those mods to CKAN-managed ones, you can select them for "Upgrade". If you get an error like:
+To convert those mods to CKAN-managed ones, you can select them for "Upgrade" if they are marked as compatible with your game version. If you get an error like:
 
 > DLL for module X found at Y, but it's not where CKAN would install it
 
-... you need to manually uninstall the mod first.
+...you need to manually uninstall the mod first.
 
 Note that not all manually installed mods can be autodetected. CKAN considers a mod to be manually installed if and only if it finds a DLL file that it didn't install with a filename matching the module's identifier in the CKAN metadata (plus some optional version info). For example, if you manually install `ModuleManager.4.2.2.dll` in your GameData folder, CKAN will consider `ModuleManager` to be manually installed. This means that CKAN cannot autodetect mods without plugins or mods where the plugin name does not match the identifier. If you are a mod author interested in renaming your DLL to help with autodection of your mod, we would be happy to help you figure out your mod's identifier.
 
