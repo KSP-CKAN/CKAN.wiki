@@ -15,6 +15,7 @@ For more information, see [[About]].
 You can download the latest release here:
 
 [<img src="https://img.shields.io/github/downloads/KSP-CKAN/CKAN/latest/total.svg?label=%E2%A4%93Download&style=plastic" height="48px" />](https://github.com/KSP-CKAN/CKAN/releases/latest)
+
 https://github.com/KSP-CKAN/CKAN/releases/latest
 
 You can place the executable in any folder you like; the client can manage all your KSP installations from anywhere on your disk, so you don't have to worry about its location. If you place it in the root of your KSP game folder, it will default to managing that folder (this is called a "portable instance" because it is useful for thumb drives).
