@@ -1,6 +1,6 @@
 This page explains how to use CKAN to install mods. CKAN is under development, so the information on this page might be out of date.
 
-For help with installing, see [[Home#Installing-CKAN]] or find your platform's link in the sidebar →.
+For help with installing, see [[Home#Installing CKAN]] or find your platform's link in the sidebar →.
 
 ## Using CKAN
 
