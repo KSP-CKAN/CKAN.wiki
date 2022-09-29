@@ -18,7 +18,7 @@ CKAN is available in the AUR: https://aur.archlinux.org/packages/ckan/
    ```
    sudo pacman -S --needed base-devel git
    ```
-<details><summary>Arch's msbuild was <a href="https://bugs.archlinux.org/task/71007">somewhat recently broken (May 2021)</a>, but seems to be fixed now. Expand this if you need the workaround instructions.</summary>
+<details><summary>Arch's msbuild was <a href="https://bugs.archlinux.org/task/71007">somewhat recently broken (May 2021)</a>, but seems to be fixed now (August 2022). Expand this if you need the workaround instructions.</summary>
 
 5. Copy `System.Reflection.Metadata.dll` from the .deb package provided by mono-project.com (Arch's copy was too old for msbuild):
    ```
