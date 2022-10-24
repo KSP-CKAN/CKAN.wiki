@@ -30,6 +30,7 @@ xhost +si:localuser:$USER
 # rm -rf "/home/deck/.local/share/steam/steamapps/Kerbal Space Program/CKAN/registry.locked"  # Uncomment to run from gaming mod (Carreful to not run it twice!)
 cd "/home/deck/.local/share/steam/steamapps/Kerbal Space Program"
 distrobox enter archlinux -- mono ckan.exe
+```
 
 # Add it to steam librairy
 
