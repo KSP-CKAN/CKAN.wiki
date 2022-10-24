@@ -7,6 +7,16 @@ curl -s https://raw.githubusercontent.com/89luca89/distrobox/main/install | sh -
 curl -s https://raw.githubusercontent.com/89luca89/distrobox/main/extras/install-podman | sh -s -- --prefix ~/.local
 ```
 
+This will install Distrobox, as well as Podman, the container software that Distrobox is built on.
+
+Then, open your `/home/deck/.bashrc` file in a text editor such as KWrite and add the following lines at the end:
+```bash
+xhost +si:localuser:$USER
+export PATH=$HOME/.local/bin:$PATH
+export PATH=$HOME/.local/podman/bin:$PATH
+```
+The first line grants applications on Distrobox the required permissions to connect to the X server (and therefore open graphical windows). The last two lines add Distrobox and Podman to the PATH variable so we can actually run them.
+
 ## Creating a container
 In a new Konsole window, run `distrobox create -i archlinux`. When asked if you want to pull the image, press enter at the Y/n prompt and select the top option. This will create a new container running Arch Linux, which we can install Mono into without requiring write access to the Deck's root filesystem.
 
@@ -25,22 +35,17 @@ To make it easier to launch CKAN, create a new text file called ckan.sh in the s
 #!/usr/bin/env sh
 export PATH=/home/deck/.local/bin:$PATH  # Import distrobox utilities
 export PATH=/home/deck/.local/podman/bin:$PATH  # Import distrobox utilities
-xhost +si:localuser:$USER  # To run the graphical instance from distrobox
-# rm -rf "/home/deck/.local/share/steam/steamapps/Kerbal Space Program/CKAN/registry.locked"  # Uncomment to run from gaming mod (Carreful to not run it twice!)
-# distrobox enter archlinux -- sudo pacman -Syu  # Uncomment to keep your containers up to date
-cd "/home/deck/.local/share/steam/steamapps/Kerbal Space Program"  # Change the path to your ckan.exe location
+xhost +si:localuser:$USER  # To allow distrobox to open graphical applications
+# rm -rf "/home/deck/.local/share/steam/steamapps/Kerbal Space Program/CKAN/registry.locked"
 distrobox enter archlinux -- mono ckan.exe  # Run the CKAN application
 ```
 Set this file as executable in its properties (right click), and open it to run CKAN. You can also add this file to Steam as a non-Steam game to access CKAN from Gaming Mode.
 
+## Running in Gaming Mode
+
+Right click on ckan.sh and select `Add to Steam` to add CKAN as a non-Steam game. Edit ckan.sh and remove the `#` at the start of the `rm -rf` line; we need to remove the lock file as Steam force-quits applications when you exit them in gaming mode. If your KSP install is not in the default Steam location you will need to change the file path here appropriately.
+
+However, there are some graphical issues in gaming mode, so you may want to stick to running CKAN in desktop mode. You may want to create a [.desktop file](https://wiki.archlinux.org/title/desktop_entries#File_example) on your desktop that runs your ckan.sh file.
+
 ## Keeping your container updated
 It's a good idea to keep the packages in your container up to date; you can do this with `distrobox enter archlinux -- sudo pacman -Syu`.
-
-## Add it to steam librairy
-
-Right click on ckan.sh and select `Add to Steam`.
-Then go in property of CKAN and check that target is `"/home/deck/.local/share/steam/steamapps/Kerbal Space Program/ckan.sh"`.
-
-## Conclusion
-
-There are some graphical issues from gaming mode so run CKAN from desktop mod insteed. You can also create a [Desktop application](https://wiki.archlinux.org/title/desktop_entries#File_example) that run the sh script.
