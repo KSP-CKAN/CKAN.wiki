@@ -18,7 +18,6 @@
   - [[Installing CKAN on Solus]]
   - [[Installing CKAN on Steam Deck]]
   - [[Installing CKAN on Ubuntu]]
-  - [[Installing CKAN on SteamOS (Steam deck)]]
 
 ### Using CKAN
 
