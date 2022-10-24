@@ -42,7 +42,6 @@ distrobox enter archlinux -- mono ckan.exe  # Run the CKAN application
 Set this file as executable in its properties (right click), and open it to run CKAN. You can also add this file to Steam as a non-Steam game to access CKAN from Gaming Mode.
 
 ## Running in Gaming Mode
-
 Right click on ckan.sh and select `Add to Steam` to add CKAN as a non-Steam game. Edit ckan.sh and remove the `#` at the start of the `rm -rf` line; we need to remove the lock file as Steam force-quits applications when you exit them in gaming mode. If your KSP install is not in the default Steam location you will need to change the file path here appropriately.
 
 However, there are some graphical issues in gaming mode, so you may want to stick to running CKAN in desktop mode. You may want to create a [.desktop file](https://wiki.archlinux.org/title/desktop_entries#File_example) on your desktop that runs your ckan.sh file.
