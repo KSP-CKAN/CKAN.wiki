@@ -16,6 +16,7 @@
   - [[Installing CKAN on Fedora]]
   - [[Installing CKAN on openSUSE]]
   - [[Installing CKAN on Solus]]
+  - [[Installing CKAN on Steam Deck]]
   - [[Installing CKAN on Ubuntu]]
 
 ### Using CKAN
