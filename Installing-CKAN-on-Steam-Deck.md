@@ -1,5 +1,6 @@
-The Steam Deck's operating system features an immutable root filesystem, meaning Mono can't be installed. To get around this, we can use [Distrobox](https://github.com/89luca89/distrobox) to create a container in which we can install Mono and CKAN.
+The Steam Deck's operating system features an immutable root filesystem, meaning Mono can't be installed. To get around this, we can use [Distrobox](https://github.com/89luca89/distrobox) to create a container in which we can install Mono and CKAN. We can also use [Lutris](https://lutris.net) to run it with Wine.
 
+# Distrobox Method
 ## Installing Distrobox
 Open Konsole in desktop mode and run the following two commands:
 ```bash
@@ -48,3 +49,13 @@ However, there are some graphical issues in gaming mode, so you may want to stic
 
 ## Keeping your container updated
 It's a good idea to keep the packages in your container up to date; you can do this with `distrobox enter archlinux -- sudo pacman -Syu`.
+
+# Lutris Method
+## Installing Lutris
+Install Lutris via Discover. See [Lutris downloads page](https://lutris.net/downloads) for more info.
+
+## Installing CKAN
+Download the latest ckan.exe from [GitHub Releases](https://github.com/KSP-CKAN/CKAN/releases). In Lutris, add a new windows game and select the CKAN exe. You will need to add dotnet45 to the wine prefix via Winetricks. Copy the ckan exe into the new "game" drive_c and set CKAN's Lutris config to point to the same file.
+
+## Running CKAN for the first time
+When selecting a new instance and you get to Z:\home\deck, you'll need to type `.local` to continue on to `Z:\home\deck\.local\share\Steam\steamapps\common\Kerbal Space Program` or wherever you have KSP installed.
