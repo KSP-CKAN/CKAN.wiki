@@ -49,7 +49,7 @@ Adding a mod to CKAN is a matter of writing a small [YAML](https://en.wikipedia.
 
    The `spec_version` is the version of CKAN required to read the metadata.
 
-   See [the license list](https://github.com/KSP-CKAN/CKAN/blob/master/CKAN.schema#L444-L477) for values you can use for `license`.
+   See [the license list](https://github.com/KSP-CKAN/CKAN/blob/master/CKAN.schema#L458-L491) for values you can use for `license`.
 
    The `homepage` is the URL for support and discussion of your mod, usually a thread on the KSP forum.
 
