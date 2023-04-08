@@ -6,7 +6,7 @@ This page is a wiki; please feel free to contribute, and **be bold** with your e
 
 There are two quick-and-easy ways to request a mod be added to CKAN. Most mod authors should use one of these options.
 
-1. [Submit an issue](https://github.com/KSP-CKAN/NetKAN/issues/new?assignees=&labels=Mod-request&template=mod_request.md&title=%5BMod%5D) containing details about the mod
+1. Submit an issue [for KSP1](https://github.com/KSP-CKAN/NetKAN/issues) or [for KSP2](https://github.com/KSP-CKAN/KSP2-NetKAN/issues) containing details about the mod
 2. Upload your mod to [SpaceDock](https://spacedock.info/) and check the CKAN checkbox:
 
    ![SpaceDock new mod screen](https://i.imgur.com/PDjnpwJ.png) ![SpaceDock Add mod to CKAN checkbox](https://i.imgur.com/FvbzLjG.png)
@@ -68,6 +68,10 @@ Adding a mod to CKAN is a matter of writing a small [YAML](https://en.wikipedia.
    ```yaml
    $vref: '#/ckan/ksp-avc'
    ```
+   If you have a swinfo.json file, only add this:
+   ```yaml
+   $vref: '#/ckan/space-warp'
+   ```
    If you have no version file and your mod is compatible with one game version:
    ```yaml
    ksp_version: 1.9.1
@@ -78,7 +82,7 @@ Adding a mod to CKAN is a matter of writing a small [YAML](https://en.wikipedia.
    ksp_version_max: 1.9
    ```
    Note that mods hosted on SpaceDock will use the compatibility info entered into SpaceDock by default.
-5. Tell CKAN how to install your mod, if needed. By default, CKAN will look for a folder named after the identifier and copy it to GameData, which is correct and sufficient for many mods. If you need something more complex, add one install stanza per folder to install:
+5. Tell CKAN how to install your mod, if needed. By default, CKAN will look for a folder named after the identifier and copy it to GameData for KSP1 or BepInEx/plugins for KSP2, which is correct and sufficient for many mods. If you need something more complex, add one install stanza per folder to install:
    ```yaml
    install:
      - find: FolderA
@@ -114,6 +118,10 @@ Adding a mod to CKAN is a matter of writing a small [YAML](https://en.wikipedia.
       ```bash
       netkan.exe --verbose <identifier>.netkan
       ```
+      For KSP2:
+      ```bash
+      netkan.exe --game KSP2 --verbose <identifier>.netkan
+      ```
    3. If there's a problem, you'll see an error message. Otherwise, netkan.exe will produce a `.ckan` file (the mod's full/inflated metadata) in the same directory.
    4. Download [`ckan.exe`](https://github.com/KSP-CKAN/CKAN/releases)
    5. Try installing the mod:
@@ -124,9 +132,9 @@ Adding a mod to CKAN is a matter of writing a small [YAML](https://en.wikipedia.
       ```bash
       ckan.exe show <identifier>
       ```
-8. Create a pull request in the [NetKAN repository](https://github.com/KSP-CKAN/NetKAN) that adds your file
-   1. Open the [NetKAN folder in the NetKAN repo](https://github.com/KSP-CKAN/NetKAN/tree/master/NetKAN)
-   2. Click "[Create new file](https://github.com/KSP-CKAN/NetKAN/new/master/NetKAN)"
+8. Create a pull request in the [NetKAN repository](https://github.com/KSP-CKAN/NetKAN) for KSP1 or the [KSP2-NetKAN repository](https://github.com/KSP-CKAN/KSP2-NetKAN) that adds your file
+   1. Open the NetKAN folder in the repo
+   2. Click "Create new file"
    3. Set the file name to `<identifier>.netkan`
    4. Paste the contents of your .netkan file into the text box
    5. Click "Propose new file"
@@ -141,7 +149,7 @@ When reviewing a new netkan file, make sure the following things are correct:
 
 - [ ] License - should match license inside ZIP or on forum thread
 - [ ] Homepage - should point to forum thread
-- [ ] `$vref` - set if ZIP contains a .version file
+- [ ] `$vref` - set if ZIP contains a .version file or a swinfo.json file
 - [ ] [[Tags|Suggested Tags]]
 - [ ] Dependencies / conflicts
 
@@ -204,7 +212,7 @@ There are two main ways to handle this kind of requirement.
 
 ### Module Manager
 
-The best approach is to use [Module Manager](https://forum.kerbalspaceprogram.com/index.php?/topic/50533-*) to make your changes without altering the original files. This results in simpler metadata in CKAN as well as easier manual installation (since users can simply copy both mods' files rather than carefully splicing and replacing some of them).
+The best approach for KSP1 mods is to use [Module Manager](https://forum.kerbalspaceprogram.com/index.php?/topic/50533-*) to make your changes without altering the original files (Module Manager is not available for KSP2). This results in simpler metadata in CKAN as well as easier manual installation (since users can simply copy both mods' files rather than carefully splicing and replacing some of them).
 
 The `planetsList.cfg` file defines a [KSP ConfigNode](https://github.com/sarbian/ModuleManager/wiki/Module-Manager-Syntax) object called `Scatterer_planetsList`. A Module Manager config file can modify this object when the game is loaded without changing the original file, using the `@` syntax to modify a node defined elsewhere:
 
