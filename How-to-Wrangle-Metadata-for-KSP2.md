@@ -2,8 +2,8 @@
 
 Metadata Wranglers are in charge of making sure individual mods install correctly. Each file from the mod should be installed to the correct location, and all dependencies should be accounted for.
 
-- [[How-does-CKAN-work]]
-- [[Adding-a-mod-to-the-CKAN#advanced]]
+- [[How does CKAN work]]
+- [[Adding a mod to the CKAN#advanced]]
 - https://github.com/KSP-CKAN/CKAN/blob/master/Spec.md
 - http://status.ksp-ckan.space/
   - The links currently go to KSP1 only (and 404), but you can still see warnings and errors
@@ -27,7 +27,7 @@ Incoming pull requests accumulate here:  https://github.com/KSP-CKAN/KSP2-NetKAN
   - Add review comments for human-generated PRs if something's not right
 - Click the Checks tab for verbose validation output under "Test modified netkans"
   - Make sure the installed files are right under "Installing (mod name)"
-  - Add `ckan compat 0.1.1.0` to the PR body to simulate the user [adding compatible versions](User-guide#choosing-compatible-game-versions)
+  - Add `ckan compat 0.1.1.0` to the PR body to simulate [[User guide#choosing compatible game versions]]
   - You can re-run the Checks manually if you change something other than the netkan
 - To make more changes:
   1. Click the Files tab
