@@ -1,6 +1,4 @@
-This page explains how to use CKAN to install mods. CKAN is under development, so the information on this page might be out of date.
-
-For help with installing, see [[Home#Installing CKAN]] or find your platform's link in the sidebar →.
+This page explains how to use CKAN to install mods. For help with installing CKAN, see [[Home#Installing CKAN]] or find your platform's link in the sidebar →.
 
 ## Using CKAN
 
@@ -21,7 +19,7 @@ The first time you open a particular game instance in CKAN, it will ask if you w
 
 #### Adding game folders
 
-At first startup, CKAN will look for a KSP folder in the path where Steam normally installs it. If no such folder is found, you will need to tell CKAN where to find your copy of the game. To tell CKAN about your game folder or add more folders later:
+At first startup, CKAN will look for a game folder in the path where Steam normally installs it. If no such folder is found, you will need to tell CKAN where to find your copy of the game. To tell CKAN about your game folder or add more folders later:
 
 1. File &rarr; Manage game instances (the popup will appear automatically if CKAN couldn't find the game)
 
@@ -29,7 +27,7 @@ At first startup, CKAN will look for a KSP folder in the path where Steam normal
 2. The Manage Game Instances window will appear. Click New game instance &rarr; Add Instance to CKAN
 
    ![newinstmenu](https://i.imgur.com/iP7HW1a.png)
-3. A file open dialog will appear. Navigate to your KSP folder and select the `buildID.txt` or `buildID64.txt` file.
+3. A file open dialog will appear. Navigate to your game folder and select the `buildID.txt` or `buildID64.txt` file for KSP1 or `KSP2_x64.exe` for KSP2.
 
    ![fileopendialog](https://i.imgur.com/7QFypx3.png)
 4. Click Open. The game folder will be added to CKAN's list of known game folders.
@@ -76,7 +74,7 @@ CKAN keeps track of which game versions each mod supports, according to the mod 
 
 ![compatibility popup](https://i.imgur.com/cCfeSCh.png)
 
-Remember that KSP often breaks mod compatibility, even between minor versions! If you install mods that are not explicitly compatible with your game version, your game may become unstable or raise error messages. Use this feature at your own risk! Do **not** blanket-select every version!
+Games often break mod compatibility, even between minor versions! If you install mods that are not explicitly compatible with your game version, your game may become unstable or raise error messages. Use this feature at your own risk! Do **not** blanket-select every version!
 
 ### Using the console UI
 
