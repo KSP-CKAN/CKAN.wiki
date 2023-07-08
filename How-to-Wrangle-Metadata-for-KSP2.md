@@ -6,6 +6,7 @@ Metadata Wranglers are in charge of making sure individual mods install correctl
 - [[Adding a mod to the CKAN#advanced]]
 - https://github.com/KSP-CKAN/CKAN/blob/master/Spec.md
 - http://status.ksp-ckan.space/
+  (Uncheck the "KSP" checkbox at the top to view only KSP2 mods)
 - Subscribe to notifications from both metadata repos
   - https://github.com/KSP-CKAN/KSP2-NetKAN
     (netkans, the templates that CKAN uses to find releases and fills in)
