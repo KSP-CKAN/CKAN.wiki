@@ -62,3 +62,12 @@ To change an existing netkan, create a pull request:
 - Always have an `install` property because we're going to have to change the default install stanza (install identifier to BepInEx/plugins) eventually
 - Don't install bundled dependencies; add a `depends` clause instead
 - If you're not sure about anything, ask other team members. It's better to delay for a day or two than to break users' installs and have to clean things up.
+
+# Keeping track of new game versions
+
+We have two files containing lists of all the game versions in JSON format, which are used by the compatible versions dialog, the modpack editing tab, and certain staging and validation checks in Netkan. SpaceDock has a scheduled task that imports the list automatically, so adding a version to these files will also add it to SpaceDock.
+
+- [Embedded build map (compiled into `ckan.exe` at build time)](https://github.com/KSP-CKAN/CKAN/blob/master/Core/builds-ksp2.json)
+- [Remote build map (retrieved from network when updating registry)](https://github.com/KSP-CKAN/KSP2-CKAN-meta/blob/main/builds.json)
+
+These files need to be updated manually when a new game version is released. There is no automated validation associated with them, so a pull request isn't needed unless you want a manual reviewer to sanity check your changes before merging.
