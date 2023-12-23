@@ -35,6 +35,7 @@ These tags group mods by what they change about the gameplay. Each mod may have 
 * **crewed** - Mods that enhance crewed gameplay, along the lines of life support, colony-building, and station-building
 * **uncrewed** - Mods that enhance uncrewed gameplay
 * **stock-inventory** - Mods that enhance the stock inventory system
+* **first-person** - Mods that provide or enhance a first-person view, such as IVAs and props
 
 ## New tags
 
