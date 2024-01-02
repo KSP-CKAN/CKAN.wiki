@@ -86,11 +86,11 @@ ckan consoleui
 
 In general the console UI obeys conventions of DOS applications from the early 1990s. The bottom line of the window describes keystrokes that are currently available, in addition to:
 
-- Tab - Move the focus from one field to the next
-- Arrows - Move the focus up, down, left, or right within the currently focused field
-- Alt+X - Quit
+- <kbd>TAB</kbd> - Move the focus from one field to the next
+- <kbd>↑</kbd><kbd>↓</kbd><kbd>←</kbd><kbd>→</kbd> - Move the focus up, down, left, or right within the currently focused field
+- <kbd>Alt</kbd>+<kbd>X</kbd> - Quit
 
-In most screens, additional options are available via the hamburger menu, accessed via **F10**.
+In most screens, additional options are available via the hamburger menu, accessed via <kbd>F10</kbd>.
 
 For more details, see the documentation from when the console UI was created:
 
@@ -98,17 +98,17 @@ For more details, see the documentation from when the console UI was created:
 
 #### Choosing compatible game versions
 
-1. F10
+1. <kbd>F10</kbd>
 2. Game instance settings...
-3. Tab three times to get to the compatible version list
-4. Press A and select a new version from the list to add it as compatible
+3. Press <kbd>TAB</kbd> three times to get to the compatible version list
+4. Press <kbd>A</kbd> and select a new version from the list to add it as compatible
 
 ### Using the command line
 
 On Windows, follow the instructions from [this awesome reddit comment](https://www.reddit.com/r/KerbalSpaceProgram/comments/2m9hyl/the_comprehensive_kerbal_archive_network_ckan_mod/cm2qmg4):
 
 1. In the folder where the .exe lives go up one folder
-2. Hold shift and right-click the folder you just left
+2. Hold <kbd>Shift<kbd> and right-click the folder you just left
 3. Click "Open command window here"
 4. Type `ckan.exe help` to get started
 
@@ -124,7 +124,9 @@ Advanced users might like the command line more. If you have already used packag
 
 To run any command, just type
 
-	ckan.exe <command>
+```
+ckan.exe <command>
+```
 
 on your terminal. Note that ckan, like many other package managers, does not run in an interactive session: each command is a self-contained operation.
 
@@ -142,7 +144,9 @@ Here are the commands you will need the most:
 
 To see the full list of available commands, just run
 
-	ckan.exe help
+```
+ckan.exe help
+```
 
 ### Disk space management
 
