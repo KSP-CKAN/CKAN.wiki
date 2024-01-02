@@ -32,6 +32,7 @@ If you need help, refer to the instructions for your platform:
   - [[Installing CKAN on Fedora]]
   - [[Installing CKAN on openSUSE]]
   - [[Installing CKAN on Solus]]
+  - [[Installing CKAN on Steam Deck]]
   - [[Installing CKAN on Ubuntu]]
 
 For help _using_ CKAN after you install it, see the [[User guide]].
