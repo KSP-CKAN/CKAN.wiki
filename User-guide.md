@@ -108,7 +108,7 @@ For more details, see the documentation from when the console UI was created:
 On Windows, follow the instructions from [this awesome reddit comment](https://www.reddit.com/r/KerbalSpaceProgram/comments/2m9hyl/the_comprehensive_kerbal_archive_network_ckan_mod/cm2qmg4):
 
 1. In the folder where the .exe lives go up one folder
-2. Hold <kbd>Shift<kbd> and right-click the folder you just left
+2. Hold <kbd>Shift</kbd> and right-click the folder you just left
 3. Click "Open command window here"
 4. Type `ckan.exe help` to get started
 
