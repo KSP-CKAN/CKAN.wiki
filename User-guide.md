@@ -28,8 +28,6 @@ At first startup, CKAN will look for a game folder in the path where Steam norma
 
    ![newinstmenu](https://i.imgur.com/iP7HW1a.png)
 3. A file open dialog will appear. Navigate to your game folder and select the game executable file (`KSP_x64.exe` for KSP1 or `KSP2_x64.exe` for KSP2).
-
-   ![fileopendialog](https://i.imgur.com/7QFypx3.png)
 4. Click Open. The game folder will be added to CKAN's list of known game folders.
 5. If you want CKAN to use this folder at startup, select it in the list and check the "Set as default" checkbox
 6. Click the Select button and enjoy!
