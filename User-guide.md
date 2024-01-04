@@ -27,7 +27,7 @@ At first startup, CKAN will look for a game folder in the path where Steam norma
 2. The Manage Game Instances window will appear. Click New game instance &rarr; Add Instance to CKAN
 
    ![newinstmenu](https://i.imgur.com/iP7HW1a.png)
-3. A file open dialog will appear. Navigate to your game folder and select the `buildID.txt` or `buildID64.txt` file for KSP1 or `KSP2_x64.exe` for KSP2.
+3. A file open dialog will appear. Navigate to your game folder and select the game executable file (`KSP_x64.exe` for KSP1 or `KSP2_x64.exe` for KSP2).
 
    ![fileopendialog](https://i.imgur.com/7QFypx3.png)
 4. Click Open. The game folder will be added to CKAN's list of known game folders.
