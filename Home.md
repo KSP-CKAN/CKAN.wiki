@@ -1,4 +1,4 @@
-Welcome to the CKAN wiki! Editing is currently locked to team members only due to some vandalism (which GitHub lacks tools to mitigate), but we hope to unlock it soon. If and when we do, you can contribute to improve it! Please **be bold** with your edits and don't be afraid to participate!
+Welcome to the CKAN wiki! You can contribute to improve it! Please **be bold** with your edits and don't be afraid to participate!
 
 ### What is CKAN?
 
