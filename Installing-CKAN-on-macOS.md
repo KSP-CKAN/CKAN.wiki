@@ -22,6 +22,9 @@ For more information, check [this PR](https://github.com/KSP-CKAN/CKAN/pull/2911
 
 ## Installing via Homebrew
 
+**UPDATE of January 2024:**
+On MacOS Sonoma, CKAN will appear to work with the below commands, but will quickly break and begin hanging on every download.
+
 **UPDATE of April 2020:**
 
 This worked for me on macOS Mojave:
