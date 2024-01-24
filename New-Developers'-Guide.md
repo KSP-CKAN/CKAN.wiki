@@ -6,7 +6,7 @@ This document aims to explain the inner workings of CKAN as well as describe the
 
 As with anything CKAN, this document is always open to corrections and improvements. Please note that any contribution must follow the [Contribution guidelines](https://github.com/KSP-CKAN/CKAN/blob/master/CONTRIBUTING.md) and the [[Code of Conduct]].
 
-Due to CKAN being actively developed this document may be incomplet or inkorrekt, some details may change or may have already changed. Hopefully the program structure remains relatively the same (or it'd be reasonable to update this).
+Due to CKAN being actively developed this document may be incomplete or incorrect, some details may change or may have already changed. Hopefully the program structure remains relatively the same (or it'd be reasonable to update this).
 
 All code examples are in pseudo- C#. All typenames look like `SomeClassType`. This is some code:
 
