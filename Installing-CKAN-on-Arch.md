@@ -47,6 +47,12 @@ CKAN is available in the AUR: https://aur.archlinux.org/packages/ckan/
 
 This will add CKAN to your system application menus, so you can run it from there.
 
+## Import certificates
+
+See [[SSL-certificate-errors#importing-system-certificates]] if you encounter unexpected errors downloading mods.
+
+Further information and troubleshooting options available in the [Arch Wiki](https://wiki.archlinux.org/title/Mono).
+
 ## Run CKAN
 
 If you download the `ckan.exe` file from our release page, run it with:
@@ -100,11 +106,3 @@ The stack trace is visible when CKAN is launched in a terminal using `mono ckan.
 
 Unfortunately there is nothing one can do to fix this problem directly but the bug should be fixed in the next stable release of mono.
 In the mean time, one can either use the console UI which is not affected by this bug instead of the GUI or downgrade the mono package to version 6.10.0.104-1 or older.
-
-### Erroneous 404 errors when downloading most mods
-
-If you are getting failed downloads saying the server returned a 404 error when attempting to install mods, and you're certain that the URL is correct and it's not a network or firewall issue, it could be an issue with your mono installation certificate store. Fix with the command: 
-
-`# cert-sync /etc/ssl/certs/ca-certificates.crt`
-
-Further information and troubleshooting options available in the [Arch Wiki](https://wiki.archlinux.org/title/Mono)
