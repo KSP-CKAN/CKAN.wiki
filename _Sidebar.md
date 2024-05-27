@@ -28,6 +28,8 @@
 - [[Clean and reinstall process]]
 - [[Sharing a modlist (metapackages)]]
 - [[Adding a GitHub API authtoken]]
+- [[Creating your own netkan files]]
+- [[Creating your own metadata repositories]]
 
 ### Contributing
 
