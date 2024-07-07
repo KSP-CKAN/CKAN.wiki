@@ -1,10 +1,10 @@
 **NOTE: These instructions might not work in the future.
 The Lutris-Method was last revised in 07.2024.
-The Distrobox-Method does not currently work.
+The Distrobox-Method does not currently work.**
 
-These instructions were contributed by CKAN users who have Steam Decks (no one on the CKAN team has one).
+**These instructions were contributed by CKAN users who have Steam Decks (no one on the CKAN team has one).**
 
-Proceed only if you are prepared to figure things out yourself, and we'd love it if you could make improvements!**
+**Proceed only if you are prepared to figure things out yourself, and we'd love it if you could make improvements!**
 
 ___
 
