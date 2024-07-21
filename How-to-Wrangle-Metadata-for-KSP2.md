@@ -27,7 +27,7 @@ Incoming pull requests accumulate here:  https://github.com/KSP-CKAN/KSP2-NetKAN
   - Add review comments for human-generated PRs if something's not right
 - Click the Checks tab for verbose validation output under "Test modified netkans"
   - Make sure the installed files are right under "Installing (mod name)"
-  - If you get an error because a dependency isn't compatible with the same game versions, you can add `ckan compat 0.1.1.0` to the PR body to simulate [[User guide#choosing compatible game versions]]
+  - If you get an error because a dependency isn't compatible with the same game versions, you can add `ckan compat add 0.1.1.0` to the PR body to simulate [[User guide#choosing compatible game versions]]
   - You can re-run the Checks manually if you change something other than the netkan or if the mod is updated<br/>
     ![image](https://github.com/KSP-CKAN/CKAN/assets/1559108/cf908a60-09f9-49e2-a183-5382d370143b)
 - To make more changes:
