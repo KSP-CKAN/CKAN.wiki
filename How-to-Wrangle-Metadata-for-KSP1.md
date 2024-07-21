@@ -37,14 +37,14 @@ Incoming pull requests accumulate here:  https://github.com/KSP-CKAN/NetKAN/pull
   4. Commit to the PR's branch
   5. The Checks will re-run automatically, and you should receive an email if there are errors
 - Add labels if you need to communicate something to the other Wranglers (like waiting for mod author approval or waiting for a new release)
-- Clicking merge adds the changes to the `main` branch, where users will see them
+- Clicking merge adds the changes to the `master` branch, where users will see them
   - This will queue a request for the bot to re-check the mod with the new changes, which may be delayed up to 15 minutes if it's busy, and GitHub adds another 5-minute delay after that before users get the changes
 
 # Updating a netkan
 
 To change an existing netkan, create a pull request:
 
-1. Click a netkan from https://github.com/KSP-CKAN/NetKAN/tree/main/NetKAN
+1. Click a netkan from https://github.com/KSP-CKAN/NetKAN/tree/master/NetKAN
 2. Click the pencil icon
 3. Make changes
 4. Commit to a new branch
