@@ -61,6 +61,5 @@ To change an existing netkan, create a pull request:
   - `resources.homepage`
   - `resources.repository`
 - See [[Suggested Tags]] for how to maintain the `tags` property
-- Always have an `install` property because we're going to have to change the default install stanza (install identifier to BepInEx/plugins) eventually
 - Don't install bundled dependencies; add a `depends` clause instead
 - If you're not sure about anything, ask other team members. It's better to delay for a day or two than to break users' installs and have to clean things up.
