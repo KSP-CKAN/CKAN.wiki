@@ -55,6 +55,7 @@ To change an existing netkan, create a pull request:
 # Metadata best practices
 
 - New netkans should be in [YAML format](https://yaml.org/)
+- You can convert old JSON netkans to YAML with <https://codebeautify.org/json-to-yaml>
 - Many fields can be retrieved from SpaceDock, so let them be
   - `name`
   - `abstract`
