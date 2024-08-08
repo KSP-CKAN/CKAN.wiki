@@ -66,6 +66,6 @@ Some versions of CKAN may state that a game directory installed with proton "is 
 
 In order to launch the game with Proton, you must change the game command line in `Settings -> Game command lines` to the following:
 ```
-bash -c "STEAM_COMPAT_CLIENT_INSTALL_PATH=[STEAM INSTALL LOCATION]/Steam/ STEAM_COMPAT_DATA_PATH=~/.proton/ [STEAM LIBRARY LOCATION]/steamapps/common/[PROTON VERSION]/proton run ./KSP_x64.exe"
+bash -c "STEAM_COMPAT_CLIENT_INSTALL_PATH=[STEAM INSTALL LOCATION]/Steam/ STEAM_COMPAT_DATA_PATH=~/.proton/ [STEAM LIBRARY LOCATION]/steamapps/common/'[PROTON VERSION]'/proton run ./KSP_x64.exe"
 ```
 Make sure you have installed proton - the easiest way to do so is to launch any game with the proton version you want to use. In addition, you must make the `.proton` directory, and it can be placed anywhere you like, as long as you change the `STEAM_COMPAT_DATA_PATH` environment variable accordingly.
