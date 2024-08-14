@@ -38,7 +38,6 @@ Adding a mod to CKAN is a matter of writing a small [YAML](https://en.wikipedia.
 3. Fill in the file's contents with YAML or JSON metadata; a basic skeleton is:
 
    ```yaml
-   spec_version: v1.4
    identifier: <identifier>
    license: <license string>
    resources:
@@ -46,8 +45,6 @@ Adding a mod to CKAN is a matter of writing a small [YAML](https://en.wikipedia.
    tags:
      - <tag>
    ```
-
-   The `spec_version` is the version of CKAN required to read the metadata.
 
    See [the license list](https://github.com/KSP-CKAN/CKAN/blob/master/CKAN.schema#L458-L491) for values you can use for `license`.
 
@@ -164,7 +161,6 @@ Sometimes your mod's metadata might need to change due to underlying changes in 
 In these cases you can put the version-specific metadata in your downloaded ZIP file, in a file with the `.ckan` extension. The indexing bot will read this file and add any properties it contains to that version's metadata. For example, if a new version requires Ringworld 0.1.0 and conflicts with TransferWindowPlanner, putting this file in the ZIP would take care of those requirements without affecting other versions:
 
 ```yaml
-spec_version: v1.16
 depends:
   - name: Ringworld
     version: 0.1.0
