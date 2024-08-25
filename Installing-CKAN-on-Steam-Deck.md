@@ -20,11 +20,11 @@ Install Lutris and mono via Discover. See [Lutris downloads page](https://lutris
 
 ## Installing CKAN
 
-Download the latest ckan.exe from [GitHub Releases](https://github.com/KSP-CKAN/CKAN/releases). In Lutris, add a new game by clicking the "+" in the top left corner. Choose the "Add locally installed game" option. On the Game info tab, Enter a Name (ie. "CKAN") and select "Wine (Runs Windows games)" as the Runner. On the Game options tab, select ckan.exe wherever you saved it. For Arguments, enter `--asroot`. For Wine prefix create a new folder somewhere and select it (ie. `~/Games/CKAN`). Set the Prefix architecture to "32-bit". Click "Save" in the top right corner.
+Download the latest ckan.exe from [GitHub Releases](https://github.com/KSP-CKAN/CKAN/releases). In Lutris, add a new game by clicking the "+" in the top left corner. Choose the "Add locally installed game" option. On the Game info tab, Enter a Name (ie. "CKAN") and select "Wine (Runs Windows games)" as the Runner. On the Game options tab, select ckan.exe wherever you saved it. For Arguments, enter `--asroot`. For Wine prefix, create a new folder somewhere and select it (ie. `~/Games/CKAN`). Set the Prefix architecture to "32-bit". Click "Save" in the top right corner.
 
 ## Install dependencies within Lutris
 
-Within Lutris, in the Games library, click on the newly added "CKAN". Click the wine glass icon at the bottom and to the right of "Play", then select "Winetricks". You will need to wait a short time while Wine sets itself up.
+Within Lutris, in the Games library, click on the newly added "CKAN". Click the wine glass icon to the right of "Play", then select "Winetricks". You will need to wait a short time while Wine sets itself up.
 Winetricks has a quirk, that it likes to open new windows in the background. Keep in mind, that you might need to open them up through the task bar or minimize the Lutris window (and/or any other windows you have open).
 To make the following steps less painfull, select "Disable silent install“ in the wintetricks window and click OK. Choose "Select the default wineprefix" and click OK.
 You will need to add dotnet48 to the wine prefix. Select "Install a Windows DLL or component" and click OK. Scroll down to dotnet48, select it and click OK. If you have silent install active, get a snack and a book to read. You will need to wait quite some time!
