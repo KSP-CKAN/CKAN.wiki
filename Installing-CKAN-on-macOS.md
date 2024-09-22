@@ -22,6 +22,9 @@ For more information, check [this PR](https://github.com/KSP-CKAN/CKAN/pull/2911
 
 ## Installing via Homebrew
 
+**UPDATE as September 2024:**
+Clean installation of Steam, KSP, Homebrew and CKAN on Sequoia worked just fine on an M1-series using the Mojave instructions below.
+
 **UPDATE of January 2024:**
 On MacOS Sonoma, CKAN will appear to work with the below commands, but will quickly break and begin hanging on every download.
 
