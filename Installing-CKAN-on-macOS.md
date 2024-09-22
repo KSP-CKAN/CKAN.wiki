@@ -22,15 +22,8 @@ For more information, check [this PR](https://github.com/KSP-CKAN/CKAN/pull/2911
 
 ## Installing via Homebrew
 
-**UPDATE as September 2024:**
-Clean installation of Steam, KSP, Homebrew and CKAN on Sequoia worked just fine on an M1-series using the Mojave instructions below.
+Sonoma has some reported instabilities, and Sequoia works just fine; this also reportedly worked as far back as Mojave:
 
-**UPDATE of January 2024:**
-On MacOS Sonoma, CKAN will appear to work with the below commands, but will quickly break and begin hanging on every download.
-
-**UPDATE of April 2020:**
-
-This worked for me on macOS Mojave:
 ```
 $ brew update
 $ brew install mono
@@ -42,10 +35,6 @@ Installed versions are:
 ckan 1.27.0
 mono 6.8.0.105
 ```
-
-**NOTE**: As of early 2019, Mono does not work when installed via Homebrew, see [Homebrew/homebrew-core#35848](https://github.com/Homebrew/homebrew-core/issues/35848). Use the above method to install Mono.
-
-**UPDATE**: The above issue has been closed by the Homebrew team despite the problem still existing and no progress having been made toward a fix. Do not use Homebrew.
 
 <!--
 
