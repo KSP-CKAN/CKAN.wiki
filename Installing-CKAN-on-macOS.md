@@ -32,8 +32,8 @@ $ ckan consoleui
 ```
 Installed versions are:
 ```
-ckan 1.27.0
-mono 6.8.0.105
+ckan 1.34.4
+mono 6.12.0
 ```
 
 <!--
