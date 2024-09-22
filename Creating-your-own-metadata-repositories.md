@@ -32,3 +32,4 @@ x_netkan_github:
 ```
 Alternatively, you may specify a download & version in the netkan manually (see optional overrides in the metadata webtool). If you choose to do this, you will need to change the download & version with each new release, before rerunning netkan.exe.
 
+[Download for NetKAN.exe](https://ksp-ckan.s3-us-west-2.amazonaws.com/netkan.exe)
