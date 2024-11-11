@@ -2,6 +2,10 @@
 
 If this page popped up after launching CKAN, you are missing Mono! Follow the link in step 1 below to install it.
 
+## Compatibility
+
+Note that Apple's "M1" systems use the [ARM architecture, which Mono only supports for Linux, not Mac OS](https://www.mono-project.com/docs/about-mono/supported-platforms/). If you have such a system, it won't be able to run Mono, which means it also won't be able to run CKAN.
+
 ## Installing manually
 
 1. [Download and install Mono](https://www.mono-project.com/download/stable/#download-mac)
