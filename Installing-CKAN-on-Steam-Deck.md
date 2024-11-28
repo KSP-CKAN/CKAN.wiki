@@ -56,10 +56,10 @@ Select `KSP.exe`.
 
 ## (OPTIONAL) Adding CKAN to Steam
 
-If you want to be able to launch CKAN in game mode, you can add it to Steam, but this isn't necessary and it is better usability-wise to just use CKAN in desktop mode for mod management, then return to game mode to launch KSP and play. 
+If you want to be able to launch CKAN in Gaming mode, you can add it to Steam, but this isn't necessary and it is better usability-wise to just use CKAN in desktop mode for mod management, then return to Gaming mode to launch KSP and play. 
 
 In Lutris, right click CKAN and select "Create steam shortcut"
-I highly recommend you start CKAN in Desktop Mode for the first setup and initial configurations, as the UI-scaling in Gaming-Mode does not work properly and you can not exit the settings menu without stopping CKAN entirely. 
+I highly recommend you start CKAN in Desktop Mode for the first setup and initial configurations, as the UI-scaling in Gaming mode does not work properly and navigating different settings menus is quite clunky: press the STEAM button and select the menu you want to access in the game tab.
 
-For regular mod management the Desktop mode works well enough.
+For regular mod management the Gaming mode works well enough.
 Set the controller layout for CKAN to "Mouse Only", as CKAN does not support controller input.
