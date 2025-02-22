@@ -4,7 +4,7 @@ If this page popped up after launching CKAN, you are missing Mono! Follow the li
 
 ## Compatibility
 
-Note that Apple's "M1" systems use the [ARM architecture, which Mono only supports for Linux, not Mac OS](https://www.mono-project.com/docs/about-mono/supported-platforms/). If you have such a system, it won't be able to run Mono, which means it also won't be able to run CKAN.
+Note that Apple Silicon systems use the [ARM architecture, which Mono only supports for Linux, not Mac OS](https://www.mono-project.com/docs/about-mono/supported-platforms/). If you have such a system, the operating system will prompt you to install Apple's [Rosetta 2](https://support.apple.com/en-us/102527) compatibility layer before running CKAN.
 
 ## Installing manually
 
