@@ -42,7 +42,7 @@ Navigate to `.local/share/Steam/steamapps/common/Kerbal Space Program`. You will
 
 Click and drag the icon to a free place in the folder and let go. Select "Link Here".
 
-You will be prompted to enter a new link name. Enter `KSP.exe`, so CKAN recognises the executable.
+You will be prompted to enter a new link name. Enter `KSP.exe` (case sensitive!), so CKAN recognises the executable. 
 
 ## Running CKAN for the first time
 
