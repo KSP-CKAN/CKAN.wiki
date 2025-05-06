@@ -48,7 +48,7 @@ cd CKAN
    For Linux or macOS:
 
    ```
-   ./build
+   ./build.sh
    ```
 
    If nothing failed, the new `ckan.exe` will reside in the `CKAN/_build/` directory.
@@ -65,7 +65,7 @@ Windows:
 Linux or macOS:
 
 ```
-./build test
+./build.sh test
 ````
 
 All tests must pass before a pull request can be merged. If a test fails, look for problems with your changes and try to fix them. If you can't, it can sometimes be appropriate to update or remove an old test that is no longer applicable, but make sure you are not doing this simply because you don't understand what the test does or how to fix it.
@@ -81,7 +81,7 @@ sudo apt-get install libplist-utils xorriso
 For Linux and macOS:
 
 ```
-./build osx
+./build.sh osx
 ```
 
 Now the disk image is in `CKAN/_build/osx/`.
@@ -91,7 +91,7 @@ Now the disk image is in `CKAN/_build/osx/`.
 Linux only:
 
 ```
-./build deb
+./build.sh deb
 ```
 
 The package will be in `CKAN/_build/deb`.
@@ -101,7 +101,7 @@ The package will be in `CKAN/_build/deb`.
 Linux only:
 
 ```
-./build rpm
+./build.sh rpm
 ```
 
 The package will be in `CKAN/_build/rpm/RPMS/noarch`.
