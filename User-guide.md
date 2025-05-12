@@ -154,7 +154,7 @@ There are three ways CKAN can run out of disk space:
 - If your download cache fills up (chosen in the CKAN settings)
 - If your game folder fills up
 
-Depending on how your system is configured, these might all be on the same drive, or each may be on a different device with its own separate free space. There is an option for clearing the cache in the CKAN settings, and you can also specify a maximum cache size to avoid running out of space (CKAN will purge the oldest file when it reaches this limit).
+Depending on how your system is configured, these might all be on the same drive, or each may be on a different device with its own separate free space. There is an option for clearing the cache in the CKAN settings, and you can also specify a maximum cache size to avoid running out of space (CKAN will purge the oldest file when it reaches this limit). Do note that all file sizes for CKAN use powers of 2 instead of powers of 10, so 1 KiB = 1024 Bytes instead of 1 KB = 1000 Bytes.
 
 ## Logging
 
