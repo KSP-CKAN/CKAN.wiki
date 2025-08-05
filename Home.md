@@ -14,7 +14,7 @@ For more information, see [[About]].
 
 You can download the latest release here:
 
-[<img src="https://img.shields.io/github/downloads/KSP-CKAN/CKAN/latest/total.svg?label=%E2%A4%93Download&style=plastic" height="48px" />](https://github.com/KSP-CKAN/CKAN/releases/latest)
+[<img src="https://img.shields.io/github/downloads/KSP-CKAN/CKAN/total.svg?label=%E2%A4%93Download&style=plastic" height="48px" />](https://github.com/KSP-CKAN/CKAN/releases/latest)
 
 https://github.com/KSP-CKAN/CKAN/releases/latest
 
