@@ -46,7 +46,15 @@ If you are experiencing trouble with the CKAN client, see:
 - Some issues can be worked around with the [[Clean and reinstall process]]
 - You can contact us on our [Discord server](https://discord.gg/Mb4nXQD). We'd love to hear from you for any reason you need!
 
-#### Contributing
+### Connections
+
+- [CKAN on Internet Archive](https://archive.org/details/kspckanmods?sort=-publicdate)
+- [CKAN on Coveralls](https://coveralls.io/github/KSP-CKAN/CKAN)
+- [CKAN on Nuget](https://www.nuget.org/packages/CKAN)
+- [CKAN on Crowdin](https://crowdin.com/project/ckan)
+- [CKAN on DockerHub](https://hub.docker.com/orgs/kspckan/repositories)
+
+### Contributing
 
 CKAN is open source and MIT-licensed and welcomes help from anyone who is interested.
 
