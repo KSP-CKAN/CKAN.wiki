@@ -8,7 +8,7 @@ If your question isn't answered here, try our Discord server as linked in the fo
 * [Why do I need the CKAN? Can't I just go to the forums/Curse/SpaceDock to download mods?](#why-do-i-need-the-ckan-cant-i-just-go-to-the-forumscursespacedock-to-download-mods)
 * [I'm on Windows, and get an error when I click on any mod](#im-on-windows-and-get-an-error-when-i-click-on-any-mod)
 * [How do I run the CKAN on Linux/Mac?](#how-do-i-run-the-ckan-on-linuxmac)
-* [Why can't I run CKAN as an Administrator?](https://github.com/KSP-CKAN/CKAN/wiki/FAQ/_edit#why-cant-i-run-ckan-as-an-administrator)
+* [Why can't I run CKAN as an Administrator?](#why-cant-i-run-ckan-as-an-administrator)
 * [Can I import/export my list of mods?](#can-i-importexport-my-list-of-mods)
 * [CKAN says my KSP directory isn't valid, I'm pretty sure it is. Help!](#ckan-says-my-ksp-directory-isnt-valid-im-pretty-sure-it-is-help)
 * [Why does the CKAN insist on a readme file with the KSP version?](#why-does-the-ckan-insist-on-a-readme-file-with-the-ksp-version)
