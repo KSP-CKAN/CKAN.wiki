@@ -4,14 +4,15 @@ This guide uses code from the [WebBrowser plugin sample](https://github.com/KSP-
 
 ## Setting up your development environment
 
-Windows users should use the latest available Visual Studio version (free edition is fine), Linux/OSX users should use [MonoDevelop](http://www.monodevelop.com/).
-Compiling CKAN plugins requires the same setup as CKAN itself, so please follow [[this cross- platform CKAN build guide|Build-Environment]] to finish setting everything up.
+Windows users should use the latest available Visual Studio version (free edition is fine), Linux/OSX users should use [MonoDevelop](https://www.monodevelop.com/).
+
+Compiling CKAN plugins requires the same setup as CKAN itself, so please follow [[this cross-platform CKAN build guide|Build-Environment]] to finish setting everything up.
 
 ## Creating a new project
 
-After setting up your IDE, you should create a new C# .NET 4.0 project, please turn to either VS or MonoDevelop's documentation if you're unsure how to do this. You should name your project properly, plugin names should follow the CKAN identifier specification (i.e. ASCII, no spaces, no special characters except -). For this guide we've chosen `WebBrowserPlugin`. 
+After setting up your IDE, you should create a new C# .NET 4.0 project, please turn to either VS or MonoDevelop's documentation if you're unsure how to do this. You should name your project properly, plugin names should follow the CKAN identifier specification (i.e. ASCII, no spaces, no special characters except `-`). For this guide we've chosen `WebBrowserPlugin`. 
 
-At this point you should have an empty (or almost empty) project. You should add two references now - one to `ckan.exe` and another to `System.Windows.Forms`. That's it, we're ready to write some code.
+At this point you should have an empty (or almost empty) project. You should add two references now—one to `ckan.exe` and another to `System.Windows.Forms`. That's it, we're ready to write some code.
 
 ## The `IGUIPlugin` class
 
@@ -51,10 +52,10 @@ namespace WebBrowserPlugin
 This is the basic plugin setup. A few important points:
 
 * The name of the namespace and the class should match the name of your plugin DLL e.g. `FooBar.dll` should contain `class FooBar.FooBar : IGUIPlugin`
-* The name returned by GetName() is what's displayed to the user and can be any string
-* The version string passed to CKAN.Version() should be in the format "vX.Y.Z" where X, Y and Z are integers.
+* The name returned by `GetName()` is what's displayed to the user and can be any string
+* The version string passed to `CKAN.Version()` should be in the format "vX.Y.Z" where X, Y and Z are integers.
 
-If we compile this now and add WebBrowserPlugin.dll to CKAN (either from the GUI or by copying it to KSP/CKAN/Plugins) it should detect it but as we have an empty Initialize() method our plugin still does nothing. Let's change that by adding some code:
+If we compile this now and add `WebBrowserPlugin.dll` to CKAN (either from the GUI or by copying it to `<GameRoot>/CKAN/Plugins`) it should detect it but as we have an empty `Initialize()` method our plugin still does nothing. Let's change that by adding some code:
 
 ```csharp
 public override void Initialize()
@@ -84,7 +85,7 @@ public override void Initialize()
 }
 ```
 
-At this point feel free to compile and test out the code above. You should see a second tab named "SpaceDock" in CKAN which embeds a working browser with spacedock.info open. The last thing left to do is clean up after ourselves properly by implementing the `Deinitialize` method.
+At this point feel free to compile and test out the code above. You should see a second tab named "SpaceDock" in CKAN which embeds a working browser with <https://spacedock.info/> open. The last thing left to do is clean up after ourselves properly by implementing the `Deinitialize` method.
 
 ```csharp
 public override void Deinitialize()
