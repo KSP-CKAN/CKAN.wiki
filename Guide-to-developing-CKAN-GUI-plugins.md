@@ -35,7 +35,7 @@ using CKAN;
 
 namespace WebBrowserPlugin
 {
-    public class WebBrowserPlugin : CKAN.IGUIPlugin
+    public class WebBrowserPlugin : CKAN.GUI.IGUIPlugin
     {
         private readonly string NAME = "Web Browser";
         private readonly CKAN.Version VERSION = new CKAN.Version("v1.0.0");
