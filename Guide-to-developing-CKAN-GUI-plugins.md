@@ -22,7 +22,7 @@ All plugins inherit from the abstract `IGUIPlugin` class. It's a very simple int
 public abstract class IGUIPlugin
 {
     public abstract string GetName();
-    public abstract Version GetVersion();
+    public abstract ModuleVersion GetVersion();
     public abstract void Initialize();
     public abstract void Deinitialize();
 }
@@ -39,12 +39,12 @@ namespace WebBrowserPlugin
     public class WebBrowserPlugin : CKAN.GUI.IGUIPlugin
     {
         private readonly string NAME = "Web Browser";
-        private readonly CKAN.Version VERSION = new CKAN.Version("v1.0.0");
+        private readonly CKAN.ModuleVersion VERSION = new CKAN.ModuleVersion("v1.0.0");
        
         public override void Initialize() { }
         public override void Deinitialize() { }
         public override string GetName() { return NAME; }
-        public override CKAN.Version GetVersion() { return VERSION; }
+        public override CKAN.ModuleVersion GetVersion() { return VERSION; }
     }
 }
 ```
