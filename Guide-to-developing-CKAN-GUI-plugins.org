@@ -33,18 +33,20 @@ For this guide we'll need only one source file, which we'll call `WebBrowserPlug
 ```csharp
 using System.Windows.Forms;
 using CKAN;
+using CKAN.GUI;
 
 namespace WebBrowserPlugin
 {
-    public class WebBrowserPlugin : CKAN.GUI.IGUIPlugin
+    public class WebBrowserPlugin : IGUIPlugin
     {
-        private readonly string NAME = "Web Browser";
-        private readonly CKAN.ModuleVersion VERSION = new CKAN.ModuleVersion("v1.0.0");
+        private static readonly string NAME = "Web Browser";
+        private static readonly ModuleVersion VERSION = new ModuleVersion("v1.0.0");
+        private TabController tabController;
        
         public override void Initialize() { }
         public override void Deinitialize() { }
         public override string GetName() { return NAME; }
-        public override CKAN.ModuleVersion GetVersion() { return VERSION; }
+        public override ModuleVersion GetVersion() { return VERSION; }
     }
 }
 ```
@@ -53,35 +55,43 @@ This is the basic plugin setup. A few important points:
 
 * The name of the namespace and the class should match the name of your plugin DLL e.g. `FooBar.dll` should contain `class FooBar.FooBar : IGUIPlugin`
 * The name returned by `GetName()` is what's displayed to the user and can be any string
-* The version string passed to `CKAN.Version()` should be in the format "vX.Y.Z" where X, Y and Z are integers.
+* The version string passed to `CKAN.ModuleVersion()` should be in the format "vX.Y.Z" where X, Y and Z are integers.
 
 If we compile this now and add `WebBrowserPlugin.dll` to CKAN (either from the GUI or by copying it to `<GameRoot>/CKAN/Plugins`) it should detect it but as we have an empty `Initialize()` method our plugin still does nothing. Let's change that by adding some code:
 
 ```csharp
 public override void Initialize()
 {
+    // GUI.Main.tabController is private, so sneak in with Reflection to access it
+    tabController = typeof(Main).GetField("tabController",
+                                          System.Reflection.BindingFlags.NonPublic
+                                          | System.Reflection.BindingFlags.Instance)
+                                .GetValue(Main.Instance) as TabController;
+
+    // Create a new WebBrowser control
     var webBrowser = new WebBrowser();
-    // creates a new WebBrowser control
-    webBrowser.Dock = System.Windows.Forms.DockStyle.Fill;
-    // docks the control fully in the parent control
-    webBrowser.Url = new System.Uri("https://spacedock.info", System.UriKind.Absolute);
+    // Dock the control fully in the parent control
+    webBrowser.Dock = DockStyle.Fill;
     // we want to open SpaceDock
+    webBrowser.Url = new System.Uri("https://spacedock.info", System.UriKind.Absolute);
+    // Don't bother the user with useless script errors
+    webBrowser.ScriptErrorsSuppressed = true;
 
     var tabPage = new TabPage(); 
+    // Name our TabPage to something unique
     tabPage.Name = "SpaceDockBrowserTabPage";
-    // name our TabPage to something unique
+    // This is the tab name in the GUI
     tabPage.Text = "SpaceDock";
-    // this is the tab name in the GUI
 
+    // Add our WebBrowser control to the tab
     tabPage.Controls.Add(webBrowser);
-    // add our WebBrowser control to the tab
 
     // here's where the magic happens
     // we add our tab page to CKAN's TabController
     // and we then we show it to the user
     // index 1 means this will be the second tab from left to right
-    Main.Instance.tabController.m_TabPages.Add("SpaceDockBrowser", tabPage);
-    Main.Instance.tabController.ShowTab("SpaceDockBrowser", 1, false);
+    tabController.m_TabPages.Add("SpaceDockBrowser", tabPage);
+    tabController.ShowTab("SpaceDockBrowser", 1, false);
 }
 ```
 
@@ -91,9 +101,9 @@ At this point feel free to compile and test out the code above. You should see a
 public override void Deinitialize()
 {
     // hide our tab if it's open currently
-    Main.Instance.tabController.HideTab("SpaceDockBrowser");
+    tabController.HideTab("SpaceDockBrowser");
     // and remove it from the TabController
-    Main.Instance.tabController.m_TabPages.Remove("SpaceDockBrowser");
+    tabController.m_TabPages.Remove("SpaceDockBrowser");
 }
 ```
 
