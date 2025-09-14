@@ -80,8 +80,8 @@ public override void Initialize()
     // we add our tab page to CKAN's TabController
     // and we then we show it to the user
     // index 1 means this will be the second tab from left to right
-    Main.Instance.m_TabController.m_TabPages.Add("SpaceDockBrowser", tabPage);
-    Main.Instance.m_TabController.ShowTab("SpaceDockBrowser", 1, false);
+    Main.Instance.tabController.m_TabPages.Add("SpaceDockBrowser", tabPage);
+    Main.Instance.tabController.ShowTab("SpaceDockBrowser", 1, false);
 }
 ```
 
@@ -91,9 +91,9 @@ At this point feel free to compile and test out the code above. You should see a
 public override void Deinitialize()
 {
     // hide our tab if it's open currently
-    Main.Instance.m_TabController.HideTab("SpaceDockBrowser");
+    Main.Instance.tabController.HideTab("SpaceDockBrowser");
     // and remove it from the TabController
-    Main.Instance.m_TabController.m_TabPages.Remove("SpaceDockBrowser");
+    Main.Instance.tabController.m_TabPages.Remove("SpaceDockBrowser");
 }
 ```
 
