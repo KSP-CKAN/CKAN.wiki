@@ -1,6 +1,6 @@
 CKAN supports using multiple metadata repositories. This is useful if you have mods of your own that you wish CKAN managed or want to use prereleases.
 
-1. First, you will need .netkan files. Refer to Creating your own netkan files.
+1. First, you will need .netkan files. Refer to [[Creating your own netkan files]].
 2. Once you have one or more such files, download them and place them in a folder. 
 3. Download netkan.exe and place it in the same folder.
 4. Open a Command Prompt/Terminal window, navigate to that folder, and type in netkan.exe xxx.netkan (replace xxx with the name of your netkan file) --verbose.
