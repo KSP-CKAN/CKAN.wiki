@@ -1,7 +1,3 @@
-## Compatibility
-
-Note that Apple Silicon systems use the [ARM architecture, which Mono only supports for Linux, not Mac OS](https://www.mono-project.com/docs/about-mono/supported-platforms/). If you have such a system, the operating system will prompt you to install Apple's [Rosetta 2](https://support.apple.com/en-us/102527) compatibility layer before running CKAN.
-
 ## Installing manually
 
 1. Download CKAN.dmg from <https://github.com/KSP-CKAN/CKAN/releases/latest>
