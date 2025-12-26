@@ -16,7 +16,7 @@ Install Lutris via Discover.
 
 Download the latest ckan.exe from [GitHub Releases](https://github.com/KSP-CKAN/CKAN/releases). 
 
-Open the file manager, in the navigation panel on the left click on `Home`. Add the folder `Games` (if it's not already present) and in it add the folder `ckan`. You can do that by rickt clicking on any empty spot in the right panel and selecting `Create New` and then `Folder`. 
+Open the file manager, in the navigation panel on the left click on `Home`. Add the folder `Games` (if it's not already present) and in it add the folder `ckan`. You can do that by right clicking on any empty spot in the right panel and selecting `Create New` and then `Folder`. 
 
 Navigate to `Downloads`, copy `ckan.exe` and paste it in the folder you just created `Home/Games/ckan`. 
 
