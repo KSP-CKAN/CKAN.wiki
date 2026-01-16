@@ -36,6 +36,14 @@ To convert those mods to CKAN-managed ones, you can select them for "Upgrade" if
 
 Note that not all manually installed mods can be autodetected. CKAN considers a mod to be manually installed if and only if it finds a DLL file that it didn't install with a filename matching the module's identifier in the CKAN metadata (plus some optional version info). For example, if you manually install `ModuleManager.4.2.2.dll` in your GameData folder, CKAN will consider `ModuleManager` to be manually installed. This means that CKAN will not autodetect mods without DLLs or mods where the DLL name does not match the identifier. If you are a mod author interested in renaming your DLL to help with autodetection of your mod, we would be happy to help you figure out your mod's identifier.
 
+## Unreadable text on Linux
+
+See [@Xaphiosis
+'s detailed comment](https://github.com/KSP-CKAN/CKAN/issues/4497#issuecomment-3757897040) for some tips about anti-aliasing if your CKAN looks like this:
+
+<img width="1018" height="492" alt="Image" src="https://github.com/user-attachments/assets/8e7b13fd-b828-42e5-80fa-f9251c142ea1" />
+
+
 ## I have a very fast broadband connection but files are downloading extremely slow
 
 This can be due to many reasons:
