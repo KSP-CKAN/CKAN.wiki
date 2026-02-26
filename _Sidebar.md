@@ -10,7 +10,7 @@
 
 - [[Installing CKAN on Windows]]
 - [[Installing CKAN on macOS]]
-- Installing CKAN on Linux:
+- [[Installing CKAN on Linux]]:
   - [[Installing CKAN on Arch]]
   - [[Installing CKAN on Debian]]
   - [[Installing CKAN on Fedora]]
