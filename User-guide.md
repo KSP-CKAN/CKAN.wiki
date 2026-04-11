@@ -74,6 +74,11 @@ CKAN keeps track of which game versions each mod supports, according to the mod 
 
 Games often break mod compatibility, even between minor versions! If you install mods that are not explicitly compatible with your game version, your game may become unstable or raise error messages. Use this feature at your own risk! Do **not** blanket-select every version!
 
+As a general rule, selecting 1.8-1.12 in this window is safe if you're playing KSP 1.12.5.  We do not recommend selecting 1.7 or earlier.  Any mod that contains a DLL that is not compatible with KSP 1.8 or later will likely break your game.  Parts or config-only mods are often still fine.  If you wish to install an older mod, you can click on the mod's version tab and select it there rather than changing CKAN's compatibility settings:
+
+<img width="503" height="482" alt="image" src="https://github.com/user-attachments/assets/9157c049-3f7b-4c51-9cf4-23d08dd0d55c" />
+
+
 ### Using the console UI
 
 You can start the console UI by opening a terminal and running:
