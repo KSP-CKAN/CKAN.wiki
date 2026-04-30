@@ -1,5 +1,5 @@
 **NOTE: These instructions might not work in the future.
-The Lutris-Method was last revised in 10.2024.**
+The Lutris-Method was last revised in 2026-04-30.**
 
 **These instructions were contributed by CKAN users who have Steam Decks (no one on the CKAN team has one).**
 
@@ -27,8 +27,11 @@ In the `Game info` tab, Enter a Name (ie. `CKAN`) and select `Wine (Runs Windows
 Switch to the `Game options` tab.
 For Executable, click on the three dots next to the text bar, navigate to `Home/Games/ckan`. Select `ckan.exe` and click `OK`.
 For Arguments, enter `--asroot`. 
-For Wine prefix, click on the three dots next to the text bar, navigate to `Home/Games/ckan`, create a new folder `wine` and cliek `OK`. 
-Set the Prefix architecture to 32-bit. 
+For Wine prefix, click on the three dots next to the text bar, navigate to `Home/Games/ckan`, create a new folder `wine` and click `OK`. 
+
+Switch to the `System options` tab.
+Scroll to the Game execution section, and add the following environment variable:
+key: `WINEARCH`, value `win32`
 
 Click `Save` in the top right corner.
 
