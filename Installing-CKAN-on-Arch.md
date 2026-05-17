@@ -1,51 +1,17 @@
 ## Arch User Repository
 
-CKAN is available in the AUR: https://aur.archlinux.org/packages/ckan/
+CKAN is available on the AUR: https://aur.archlinux.org/packages/ckan/
 
 1. Make sure your system is up to date:
    ```
    sudo pacman -Syu
    ```
-2. Install Mono:
+2. Install CKAN with your favorite AUR helper, e.g. `paru`.
    ```
-   sudo pacman -S mono
-   ```
-3. Install msbuild:
-   ```
-   sudo pacman -S msbuild
-   ```
-4. If you haven't already, install `base-devel` and `git` so you can access packages in the Arch User Repository:
-   ```
-   sudo pacman -S --needed base-devel git
-   ```
-<details><summary>Arch's msbuild was <a href="https://bugs.archlinux.org/task/71007">somewhat recently broken (May 2021)</a>, but seems to be fixed now (August 2022). Expand this if you need the workaround instructions.</summary>
-
-5. Copy `System.Reflection.Metadata.dll` from the .deb package provided by mono-project.com (Arch's copy was too old for msbuild):
-   ```
-   mkdir -p /tmp/mono-deb
-   cd /tmp/mono-deb
-   FILE=$(curl --silent https://download.mono-project.com/repo/ubuntu/dists/preview-focal/main/binary-amd64/Packages | grep -Po "(?<=Filename: ).+mono-roslyn.+\\.deb")
-   curl https://download.mono-project.com/repo/ubuntu/${FILE} > mono.deb
-   ar p mono.deb data.tar.xz | tar xJf -  ./usr/lib/mono/4.5/System.Reflection.Metadata.dll --strip-components 5
-   sudo mv /usr/lib/mono/4.5/System.Reflection.Metadata.dll /usr/lib/mono/4.5/System.Reflection.Metadata.dll_OLD
-   sudo cp System.Reflection.Metadata.dll /usr/lib/mono/4.5
-   ```
-</details>
-
-6. Get the CKAN AUR package and build it:
-   ```
-   mkdir -p ~/builds
-   cd ~/builds
-   git clone https://aur.archlinux.org/ckan.git
-   cd ckan
-   makepkg
-   ```
-8. Install the package you built:
-   ```
-   sudo pacman -U ckan*.zst
+   paru -S ckan
    ```
 
-This will add CKAN to your system application menus, so you can run it from there.
+This will add CKAN to your system application menus, so you can run it from there or you can also run it from a shell with `ckan`.
 
 ## Import certificates
 
