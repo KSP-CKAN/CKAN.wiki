@@ -12,6 +12,11 @@
 
 ## Dark theme
 
+As of CKAN v1.36.4, dark mode is natively supported on Windows 11 via the standard system setting.
+
+<details>
+  <summary>Click to expand if you have an older version of Windows</summary>
+
 CKAN's colors are controlled by the Windows Control Panel's advanced appearance settings:
 
 ![settings](https://i.imgur.com/boA74nw.png)
@@ -26,3 +31,5 @@ Microsoft removed this window in Windows 8 and later, but the settings are still
 ![import](https://i.imgur.com/Y0doplI.png)
 
 Click Yes, then reboot to apply the settings.
+
+</details>
