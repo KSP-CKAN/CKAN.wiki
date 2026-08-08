@@ -39,12 +39,14 @@ For help _using_ CKAN after you install it, see the [[User guide]].
 
 ### Getting help
 
-If you are experiencing trouble with the CKAN client, see:
+If you are experiencing trouble with any mods that you have downloaded, please seek help on the [KSP Forum](https://forum.kerbalspaceprogram.com/forum/70-ksp1-technical-support-pc-modded-installs/), the [unofficial KSP discord server](https://discord.gg/65hp7G7), or what used to be the [official KSP discord server](https://discord.gg/ZbMp7RjVhU). This is almost certainly not an issue with the CKAN client, so please don't bother any of the CKAN team with your troubleshooting.
+
+If you are experiencing trouble with the CKAN client itself, see:
 
 - [[Troubleshooting]] for some common pitfalls and solutions
 - [Open an issue](https://github.com/KSP-CKAN/CKAN/issues/new/choose) if the problem persists
 - Some issues can be worked around with the [[Clean and reinstall process]]
-- You can contact us on our [Discord server](https://discord.gg/Mb4nXQD). We'd love to hear from you for any reason you need!
+- You can contact us on our [Discord server](https://discord.gg/Mb4nXQD). We'd love to hear from you for any CKAN troubleshooting needs!
 
 ### Connections
 
