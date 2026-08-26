@@ -25,7 +25,7 @@ Incoming pull requests accumulate here:  https://github.com/KSP-CKAN/NetKAN/pull
   <br/>![footer](https://i.imgur.com/rIUJbYq.png)
 - Make sure the `identifier` is good:
   - For most mods, it should match the name of the folder in `GameData`. Note that when this is the case, you can usually use the default `install` stanza by deleting the `install` property.
-  - For a plugin, it should match the name of the DLL. This allows CKAN to identify the mod when a user installs it manually. If the DLL's name is different from the folder name, 
+  - For a plugin, it should match the name of the DLL. This allows CKAN to identify the mod when a user installs it manually. If the DLL's name is different from the folder name, pick the one that seems less likely to change in the future. You might also contact the author to encourage more consistency.
   - The default for PRs generated from SpaceDock is whatever the user put into the name field (minus forbidden characters), which often includes extraneous junk like version info, release status, acronyms, etc. Prune that stuff so the `identifier` is just the actual core name of the mod.
 - Click the Files tab to see warnings
   - Add review comments for human-generated PRs if something's not right
